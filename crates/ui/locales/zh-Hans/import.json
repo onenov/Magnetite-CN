@@ -1,0 +1,42 @@
+{
+  "browsers": {
+    "label": "从其他浏览器导入",
+    "hint": "将该浏览器的空间、工作区或个人资料导入为相应的空间，并保留标签页、标签组和书签。所有数据仅在本机读取。",
+    "hint_help": "仅当个人资料中没有空间或工作区时，才将个人资料本身导入为空间。现有侧栏保持不变。不会复制密码、Cookie 或扩展。",
+    "none_found": "在本机上没有找到其他浏览器。",
+    "importing": "正在从 {browser} 导入…",
+    "added": "已从 {browser} 添加 {spaces}，包含 {tabs}。",
+    "added_bookmarks": "已从 {browser} 添加 {spaces}，包含 {tabs} 和 {bookmarks}。",
+    "spaces_other": "{count} 个空间",
+    "tabs_other": "{count} 个标签页",
+    "bookmarks_other": "{count} 个书签",
+    "failed": "{browser}：{error}"
+  },
+  "blocked": {
+    "text": "<b>macOS 限制其他应用访问 {browser} 的数据。</b>如要导入，请打开“系统设置 → 隐私与安全性 → 文件与文件夹”，在 Magnetite 下开启 {browser}。",
+    "reason": "macOS 限制其他应用访问其数据（系统设置 → 隐私与安全性 → 文件与文件夹）。",
+    "open_settings": "打开系统设置",
+    "waiting": "返回此窗口时，Magnetite 会重新读取 {browser} 的数据。"
+  },
+  "file": {
+    "label": "导入书签文件",
+    "hint": "支持其他浏览器导出的 HTML 文件，以及 Magnetite 导出的 JSON 或 CSV 文件。书签将导入“{space}”。",
+    "hint_help": "其他浏览器可通过“导出书签”生成该文件（Safari：文件 → 导出 → 书签…）。“{space}”中已有的网址将自动跳过。",
+    "importing": "正在导入…",
+    "choose": "选择文件…",
+    "added_other": "已将 {count} 个书签添加到“{space}”。",
+    "none_added": "该文件中的书签都已存在于“{space}”。"
+  },
+  "export": {
+    "label": "导出书签",
+    "hint": "将所有书签或指定空间的书签导出为一个文件。",
+    "hint_help": "所有浏览器均可导入 HTML；JSON 和 CSV 便于自行处理。标签页和收藏不属于书签，不会写入文件。",
+    "all_spaces": "所有空间",
+    "spaces_label": "要导出的空间",
+    "format": "格式",
+    "html": "HTML，适用于其他浏览器",
+    "csv": "CSV，适用于电子表格",
+    "button": "导出…",
+    "done_other": "已将 {count} 个书签写入下载文件夹中的 {file}。"
+  }
+}

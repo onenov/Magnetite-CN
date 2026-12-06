@@ -1,0 +1,52 @@
+{
+  "title": "通知",
+  "prompt": {
+    "wants_to": "{site} 请求执行以下操作",
+    "block": "阻止",
+    "allow": "允许",
+    "ask_later": "稍后询问",
+    "kinds": {
+      "camera": "使用摄像头",
+      "camera_control": "调整摄像头方向",
+      "microphone": "使用麦克风",
+      "location": "获取你的位置",
+      "notifications": "发送通知",
+      "clipboard": "读取你复制的文本和图片",
+      "downloads": "下载多个文件",
+      "midi": "控制你的 MIDI 设备",
+      "fonts": "使用本机字体",
+      "idle": "了解你何时在使用此电脑",
+      "windows": "在所有显示器上放置窗口",
+      "local_network": "连接到你所在网络中的设备",
+      "sensors": "使用运动传感器",
+      "storage_access": "在此网站上使用其 Cookie",
+      "links": "打开某类链接",
+      "keyboard_lock": "独占键盘输入",
+      "pointer_lock": "锁定鼠标指针",
+      "other": "使用其他功能"
+    }
+  },
+  "download": {
+    "canceled": "下载已取消",
+    "failed": "下载失败",
+    "progress": "{received} / {total}",
+    "so_far": "已下载 {received}",
+    "paused": "已暂停 · {progress}",
+    "missing": "已移动或删除",
+    "done": "已下载 · {size}",
+    "dismiss": "关闭“{name}”提示"
+  },
+  "update": {
+    "not_installed": "更新未安装",
+    "download": "下载",
+    "dismiss": "关闭提示",
+    "installing": "正在安装 Magnetite {version}…",
+    "installing_detail": "安装完成后，Magnetite 会重新启动。除无痕空间外，标签页都会保留。",
+    "available": "Magnetite {version} 已可用",
+    "restart_detail": "重新启动后即可使用新版本。除无痕空间外，标签页都会保留。",
+    "download_detail": "请从发布页下载。",
+    "restart": "重新启动以更新",
+    "whats_new": "新增功能",
+    "later": "稍后"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "problem": {
+    "host": "请输入网站的主机名，如 example.org。",
+    "listed": "列表中已有此网站。",
+    "too_much": "此网站的代码过多（CSS 和 JavaScript 各不得超过 256 KiB）。"
+  },
+  "site": "网站",
+  "code_for": "{site} 的 {kind}",
+  "code_for_this": "此网站的 {kind}",
+  "use_on": "在 {site} 上使用",
+  "use_on_this": "在此网站上使用",
+  "remove": "移除 {site} 的代码",
+  "remove_this": "移除此网站的代码",
+  "not_saved": "未保存：{reason}",
+  "intro": "为网站设置 CSS 和 JavaScript。代码能够读取和修改页面上的所有内容，请只添加你了解的代码。",
+  "intro_help": "保存 CSS 后，已打开的该站页面会立即应用新样式；JavaScript 则在每次网页加载完成后运行。域名包含其子域名。代码仅保存在本机。",
+  "full": "最多可保存 {max} 个网站。",
+  "add": "添加网站"
+}

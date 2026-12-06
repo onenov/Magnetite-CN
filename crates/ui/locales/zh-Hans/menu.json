@@ -1,0 +1,95 @@
+{
+  "app": {
+    "about": "关于 Magnetite",
+    "settings": "设置…",
+    "services": "服务",
+    "hide": "隐藏 Magnetite",
+    "hide_others": "隐藏其他应用",
+    "show_all": "全部显示",
+    "quit": "退出 Magnetite"
+  },
+  "file": {
+    "title": "文件",
+    "new_tab": "新建标签页",
+    "new_isolated_tab": "新建隔离标签页",
+    "new_window": "新建窗口",
+    "new_space": "新建空间…",
+    "private_space": "无痕空间",
+    "hide_private_space": "隐藏无痕空间",
+    "close_private_space": "关闭无痕空间",
+    "new_split": "新建分屏…",
+    "new_mini": "新建小窗",
+    "open_location": "打开地址…",
+    "screenshot": "截图…",
+    "print": "打印…",
+    "close_tab": "关闭标签页",
+    "close_window": "关闭窗口"
+  },
+  "edit": {
+    "title": "编辑",
+    "undo": "撤销",
+    "redo": "重做",
+    "cut": "剪切",
+    "copy": "复制",
+    "paste": "粘贴",
+    "paste_match_style": "粘贴并匹配样式",
+    "delete": "删除",
+    "select_all": "全选",
+    "copy_link": "复制链接",
+    "find": "查找…",
+    "find_next": "查找下一个",
+    "find_previous": "查找上一个"
+  },
+  "view": {
+    "title": "显示",
+    "toggle_sidebar": "显示或隐藏侧栏",
+    "toggle_web_panel": "显示或隐藏网页面板",
+    "reload": "重新加载网页",
+    "reload_without_cache": "绕过缓存重新加载",
+    "zoom_in": "放大",
+    "zoom_out": "缩小",
+    "actual_size": "实际大小",
+    "developer_tools": "开发者工具",
+    "console": "控制台",
+    "pick_element": "选择元素",
+    "network": "网络",
+    "reset_page": "重置网页"
+  },
+  "history": {
+    "title": "历史记录",
+    "back": "后退",
+    "forward": "前进",
+    "show_history": "显示历史记录",
+    "reopen_closed_tab": "重新打开已关闭的标签页"
+  },
+  "tabs": {
+    "title": "标签页",
+    "next_tab": "下一个标签页",
+    "previous_tab": "上一个标签页",
+    "toggle_pin": "固定或取消固定标签页",
+    "site_controls": "网站控制…"
+  },
+  "spaces": {
+    "title": "空间",
+    "next_space": "下一个空间",
+    "previous_space": "上一个空间",
+    "show_all": "显示所有空间…"
+  },
+  "extensions": {
+    "title": "扩展",
+    "none": "尚未安装扩展",
+    "show_in_sidebar": "在侧栏显示",
+    "manage": "管理扩展…",
+    "store": "Chrome 应用商店…"
+  },
+  "window": {
+    "title": "窗口",
+    "minimize": "最小化",
+    "zoom": "缩放",
+    "bring_all_to_front": "将全部窗口移到前面",
+    "downloads": "下载"
+  },
+  "help": {
+    "title": "帮助"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "archive": {
+    "title": "归档",
+    "search": "搜索已归档的标签页",
+    "remove": "从归档中移除",
+    "no_match": "未找到匹配的已归档标签页。",
+    "empty": "暂无归档。"
+  },
+  "history": {
+    "title": "历史记录",
+    "clear": "清除",
+    "clear_confirm": "清除此个人资料的记录？",
+    "search": "搜索历史记录",
+    "remove": "从历史记录中移除",
+    "no_match": "没有匹配的网页。",
+    "empty": "暂无历史记录。",
+    "private": "无痕个人资料下的网页不会留下浏览记录。"
+  },
+  "bookmarks": {
+    "title": "书签",
+    "add": "将当前网页加入书签",
+    "search": "搜索书签",
+    "empty": "尚无书签。右键点按标签页并选择“{item}”，或前往设置从其他浏览器导入。",
+    "no_match": "没有匹配的书签。",
+    "new_folder": "新建文件夹",
+    "open_in": "在“{space}”中打开",
+    "open_in_background": "在后台打开",
+    "remove": "移除书签",
+    "new_folder_inside": "在此新建子文件夹",
+    "rename_folder": "重命名文件夹",
+    "remove_folder": "移除文件夹",
+    "remove_folder_with_other": "移除文件夹及其中的 {count} 个书签",
+    "remove_folder_confirm": "再次点按以确认移除"
+  },
+  "downloads": {
+    "title": "下载",
+    "clear_title": "从列表中移除已完成和失败的下载（保留文件）",
+    "all": "所有下载…",
+    "all_title": "在可搜索的独立页面中打开完整列表",
+    "search": "搜索下载",
+    "empty": "暂无下载。",
+    "no_match": "没有该名称的下载项目。",
+    "open_file": "打开 {name}",
+    "canceled": "已取消",
+    "failed": "失败",
+    "paused": "已暂停 · {progress}",
+    "deleted": "已删除",
+    "reveal_finder": "在访达中显示",
+    "reveal_folder": "在文件夹中显示",
+    "trash": "移到废纸篓",
+    "recycle_bin": "移到回收站",
+    "copy_link": "复制下载链接",
+    "copy_file": "复制文件",
+    "copy_path": "复制文件路径",
+    "remove": "从列表中移除",
+    "pause": "暂停",
+    "resume": "恢复"
+  }
+}

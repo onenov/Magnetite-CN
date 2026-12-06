@@ -1,0 +1,748 @@
+{
+  "language": {
+    "label": "语言",
+    "hint": "用于 Magnetite 的菜单、页面和对话框。网站继续使用自己的语言。更改在下次启动后生效。",
+    "system": "跟随系统（{language}）",
+    "restart": "立即重新启动",
+    "after_restart": "重新启动后，Magnetite 将使用{language}。"
+  },
+  "page": {
+    "search": "搜索设置",
+    "section": "分类",
+    "search_results": "搜索结果",
+    "all_spaces": "所有空间",
+    "space_intro": "这些设置仅适用于此空间，包括名称、图标、外观和个人资料。选择“所有空间”可返回列表。",
+    "back_to_results": "返回全部搜索结果",
+    "everything_for": "“{query}”的全部结果",
+    "open_section": "打开“{section}”",
+    "no_match": "没有与“{query}”匹配的设置。",
+    "all_favorites": "所有收藏",
+    "favorite_intro": "这些设置仅适用于此收藏，包括名称、网址、显示位置和个人资料。选择“所有收藏”可返回列表。",
+    "all_profiles": "所有个人资料",
+    "profile_intro": "这些设置仅适用于此个人资料，包括名称、颜色及使用位置。选择“所有个人资料”可返回列表。"
+  },
+  "groups": {
+    "browsing": "浏览",
+    "organization": "整理",
+    "services": "服务",
+    "advanced": "高级"
+  },
+  "sections": {
+    "general": {
+      "label": "通用",
+      "intro": "管理窗口、命令栏和首次启动设置。无需账号。"
+    },
+    "appearance": {
+      "label": "外观",
+      "intro": "调整侧栏和 Magnetite 内置页面的外观。网站保留自己的设计。"
+    },
+    "shortcuts": {
+      "label": "快捷键",
+      "intro": "自定义执行 Magnetite 命令的快捷键，也可以清除不需要的快捷键。"
+    },
+    "tabs": {
+      "label": "标签页与归档",
+      "intro": "关闭的标签页会进入归档，长时间不用的“今天”标签页也会自动归档。归档保留期间可随时重新打开。"
+    },
+    "links": {
+      "label": "链接",
+      "intro": "设置其他应用中点按的链接、网页要求在新标签页打开的链接，以及打开或复制链接时如何处理跟踪参数。"
+    },
+    "search": {
+      "label": "搜索",
+      "intro": "在命令栏输入的内容不是网址时，使用此搜索引擎。输入关键词并按空格，可改为搜索指定网站。"
+    },
+    "adblock": {
+      "label": "内容拦截",
+      "intro": "Magnetite 可以根据所选过滤列表，在广告和跟踪器加载前将其拦截。默认关闭。"
+    },
+    "video": {
+      "label": "受保护的视频",
+      "intro": "部分流媒体服务暂时无法使用 Magnetite 的 Chromium 引擎播放，其页面会改用系统自带的网页引擎。"
+    },
+    "permissions": {
+      "label": "权限",
+      "intro": "设置网站优先使用的摄像头和麦克风，并管理此前授予的网站权限。",
+      "intro_help": "网站使用摄像头、麦克风和位置，或者发送通知、打开弹出窗口或读取剪贴板前，会先征求你的同意。可以在这里更改或撤销选择。"
+    },
+    "autofill": {
+      "label": "密码与自动填充",
+      "intro": "Magnetite 可以保存并自动填充密码、地址和银行卡信息。这些信息仅保存在本机。"
+    },
+    "code": {
+      "label": "用户脚本与样式",
+      "intro": "用自己的 CSS 和 JavaScript 更改网站的外观或行为。",
+      "intro_help": "可以隐藏页面中的某些元素、更换字体或配色，或运行小脚本。代码仅用于网站，不会应用到 Magnetite 的内置页面。"
+    },
+    "spaces": {
+      "label": "空间",
+      "intro": "按空间整理标签页和书签。每个空间可以使用独立的个人资料，也可以与其他空间共享数据。无痕空间关闭后，标签页、登录状态和历史记录都会清除。",
+      "intro_help": "空间可将标签页和书签分组。为不同空间指定个人资料，可以分别管理 Magnetite 保存的浏览数据。如需无痕浏览，请打开无痕空间：其中的内容不会保存或同步，也不会记录浏览历史。关闭无痕空间或退出 Magnetite 时，标签页、登录状态、Cookie 和网站数据都会清除。网站本身仍可能记录你的活动。"
+    },
+    "profiles": {
+      "label": "个人资料",
+      "intro": "创建多个个人资料可以隔离网站和扩展，也能分别使用不同账号登录同一网站或扩展。",
+      "intro_help": "个人资料会隔离网站的登录状态、已安装的扩展、Cookie 及其他网站存储数据。使用多个个人资料，可以为同一网站登录不同账号，减少某些跨账号跟踪，并让不同空间或收藏使用各自需要的扩展。你可以自行决定每个空间和收藏使用哪个个人资料。"
+    },
+    "favorites": {
+      "label": "收藏",
+      "intro": "将常用网站添加到侧栏顶部。收藏可在所有空间中显示，也可仅在指定空间中显示，并可共用或单独使用个人资料。",
+      "intro_help": "收藏专用于某个网站，显示在侧栏顶部，无需为它单独建立空间。每个收藏可以使用独立的个人资料，也可以与其他收藏或空间共用。使用独立的个人资料时，即使打开同一网站，收藏内的登录状态与浏览活动也会分别保存。\n\n你可以单独设置每个空间显示哪些收藏，不受个人资料选择的限制。收藏的颜色来自其个人资料，更改个人资料的颜色即可调整。"
+    },
+    "bookmarks": {
+      "label": "书签",
+      "intro": "将想保留的网站和页面加入书签，书签会按空间自动整理。选择空间即可添加或管理书签，也可将部分或全部空间的书签导出为文件。",
+      "intro_help": "加入书签的网页会显示在侧栏的书签面板中，并自动归入当前空间。你可以在各空间的书签中再建文件夹。固定标签页可复制或移动到书签，原有的文件夹结构会一并保留。其他浏览器或外部文件中的书签可导入任意空间；也可随时导出所选空间或全部空间的书签。\n\n除导入和导出外，多数操作也可直接在侧栏中完成。这里便于按空间集中管理书签。"
+    },
+    "smart": {
+      "label": "智能文件夹",
+      "intro": "自动汇集拉取请求、议题或工单。Magnetite 从本机直接访问相应服务；令牌仅保存在本机，不会同步。"
+    },
+    "sync": {
+      "label": "同步",
+      "intro": "可通过 Magnetite 的免费服务器或自建服务器，在设备间启用零知识同步。无需账号，包含 24 个单词的同步码就是唯一密钥。"
+    },
+    "extensions": {
+      "label": "扩展",
+      "intro": "可直接在 Magnetite 中从 Chrome 应用商店安装扩展。你可以选择在侧栏显示哪些扩展，全部扩展均可在菜单栏的“扩展”中找到。"
+    },
+    "developer": {
+      "label": "开发者工具",
+      "intro": "用于构建和调试网站的工具。"
+    },
+    "data": {
+      "label": "数据与隐私",
+      "intro": "Magnetite 不收集遥测数据，也不要求注册账号。了解它在本机存储的数据及会连接的少数服务器。"
+    },
+    "network": {
+      "label": "网络",
+      "intro": "设置 Magnetite 如何连接网站。"
+    },
+    "about": {
+      "label": "关于",
+      "title": "关于 Magnetite",
+      "intro": "免费的开源网页浏览器，使用 Rust 构建，内置 Chromium。标签页位于侧栏，可按空间整理，闲置后会自动归档。无需账号，不收集遥测数据。"
+    }
+  },
+  "not_saved": "未保存：{reason}",
+  "general": {
+    "windows": {
+      "title": "窗口",
+      "several": {
+        "label": "多窗口",
+        "hint": "“新建窗口”会打开另一个共用同一侧栏的窗口。此功能为新增功能，尚未在 macOS 和 Windows 上验证。",
+        "hint_help": "在其他窗口选择标签页时，标签页会移到该窗口。重启后会恢复已打开的窗口。"
+      },
+      "private_window": {
+        "label": "在独立窗口中打开无痕空间",
+        "hint": "使用独立窗口显示无痕空间。关闭该窗口也会关闭无痕空间。"
+      },
+      "panel_autoclose": {
+        "label": "自动关闭网页面板",
+        "hint": "点按网页面板后方的页面时，面板会关闭。网页面板指设置为“作为面板打开”的收藏。关闭此选项后，需手动关闭面板。"
+      },
+      "auto_pip": {
+        "label": "将播放中的视频弹出",
+        "hint": "离开正在播放视频的标签页时，视频会在画中画浮窗中继续播放。回到原标签页后，视频会回到网页中。"
+      }
+    },
+    "downloads": {
+      "title": "下载",
+      "folder": {
+        "label": "下载文件的保存位置",
+        "system": "系统的下载文件夹。",
+        "missing": "当前找不到此文件夹。",
+        "failed": "操作失败。此处信息可能已过时，请再试一次。"
+      },
+      "ask": {
+        "label": "每次下载前询问保存位置",
+        "hint": "每次下载时弹出对话框，以选择文件名和保存位置。"
+      }
+    },
+    "languages": {
+      "title": "文本与语言",
+      "spellcheck": {
+        "label": "键入时检查拼写",
+        "hint": "在网页文本框中标记拼写检查器不认识的词。"
+      },
+      "web": {
+        "label": "向网站请求的语言",
+        "hint": "按偏好顺序输入语言代码，如 zh-CN、en-US、en。留空则使用系统语言。",
+        "hint_help": "多语言网站可据此选择显示语言。更改在下次启动 Magnetite 后生效。",
+        "not_codes_other": "未保存：{codes} 不是有效的语言代码。",
+        "over_max": "未保存：最多只能设置 {max} 种语言。",
+        "refused": "未保存：操作失败。请再次移出输入框以重试。"
+      }
+    },
+    "command_bar": {
+      "title": "命令栏",
+      "quick_search": {
+        "label": "在任何位置快速搜索（{keys}）",
+        "hint": "在任意应用上方打开命令栏，所选结果会在小窗中打开。Magnetite 仅接收该组合键，不会接收其他输入。"
+      }
+    },
+    "first_start": {
+      "title": "首次启动",
+      "welcome": {
+        "label": "欢迎页面",
+        "hint": "重新显示首次启动时的问题。只有在其中做出新选择时，才会更改已有设置。",
+        "show": "再次显示"
+      }
+    }
+  },
+  "links": {
+    "other_apps": {
+      "title": "来自其他应用",
+      "default_browser": {
+        "label": "默认浏览器",
+        "yes": "其他应用中的链接将由 Magnetite 打开。",
+        "no": "其他应用中的链接将由其他浏览器打开。",
+        "waiting_mac": "正在等待 macOS…",
+        "opening_settings": "正在打开设置…",
+        "make_default": "设为默认"
+      },
+      "open_in": {
+        "label": "其他应用的链接打开位置",
+        "hint": "将 Magnetite 设为默认浏览器后，来自邮件、Slack 等应用的链接会按此设置打开。",
+        "mini": "小窗",
+        "tab": "当前空间的新标签页",
+        "peek": "预览窗口"
+      },
+      "rules": {
+        "label": "使用指定空间或标签页打开这些网站的链接",
+        "hint": "来自其他应用且匹配列表的网站链接，将在指定空间或新的隔离标签页中打开。",
+        "hint_help": "链接使用目标空间的个人资料。隔离标签页规则也适用于网页中点按的链接，但同一网站内的链接除外。域名包含其子域名，github.com/acme 则仅匹配 GitHub 的该路径。多个规则匹配时，使用最具体的一条。",
+        "site": "网站",
+        "opens_in": "打开位置",
+        "choose_space": "选择空间…",
+        "isolated": "隔离标签页",
+        "space_for": "{site} 的链接打开位置",
+        "this_site": "此网站",
+        "remove": "移除 {site} 的规则",
+        "a_site": "网站",
+        "no_site": "请输入网站地址，如 github.com 或 github.com/acme。",
+        "taken": "已有规则使用此网站。",
+        "space_gone": "原规则对应的空间已不存在，请重新选择空间。",
+        "max": "最多可保留 {max} 条规则。",
+        "add": "添加规则"
+      }
+    },
+    "pages": {
+      "title": "来自网页",
+      "new_tab": {
+        "label": "在新标签页中打开的链接",
+        "hint": "适用于“在新标签页中打开链接”、按住 {key} 点按或用鼠标中键点按。选择延迟加载可在打开标签页前节省内存。",
+        "inactive": "打开时再加载",
+        "load": "在后台加载",
+        "switch": "切换到新标签页"
+      },
+      "place": {
+        "label": "新标签页的位置",
+        "hint": "选择“来源标签页下方”可将新标签页与打开它的网页放在一起。",
+        "hint_help": "从同一网页打开的多个链接会按打开顺序排列。手动新建的标签页使用“标签页与归档”中的位置设置。",
+        "top": "与其他新标签页放在一起",
+        "below": "来源标签页下方"
+      }
+    },
+    "trackers": {
+      "title": "链接中的跟踪参数",
+      "opened": {
+        "label": "打开链接时移除跟踪参数",
+        "hint": "加载页面时移除 utm_source、fbclid 等跟踪参数。",
+        "hint_help": "从同一网站内进入此页时除外。带签名的链接和本机页面保持原样。"
+      },
+      "copied": {
+        "label": "复制链接时移除跟踪参数",
+        "hint": "“复制链接”会移除 utm_source、fbclid 等跟踪参数。"
+      }
+    }
+  },
+  "tabs": {
+    "tidying": {
+      "title": "自动整理",
+      "hint": "设置 Magnetite 如何处理闲置标签页。归档保留期间可以重新打开。",
+      "archive_after": {
+        "label": "自动归档“今天”标签页的等待时间",
+        "hint": "不影响固定标签页和收藏。"
+      },
+      "clear_keeps_current": {
+        "label": "清理时保留当前标签页",
+        "hint": "点按“今天”标签页上方的“清理”时，会保留当前标签页及其分屏内的其他网页，并归档其余标签页。关闭后会归档所有“今天”标签页。"
+      },
+      "keep_archived": {
+        "label": "归档保留时间",
+        "hint": "超过期限的标签页会从归档中永久删除；若开启同步，同步组内的所有设备也会删除。你也可以在归档视图中手动移除标签页。",
+        "forever": "永久"
+      },
+      "unload_after": {
+        "label": "闲置标签页的挂起时间",
+        "hint": "已挂起的标签页保留原位，打开时重新加载，让大量标签页也能保持较低的资源占用。"
+      },
+      "load_pinned": {
+        "label": "启动时加载固定标签页",
+        "hint": "Magnetite 启动时加载所有空间的收藏和固定标签页，首次点按即可使用。关闭后，各标签页将在首次打开时加载。"
+      },
+      "archived": {
+        "label": "已归档标签页",
+        "hint": "目前共 {number} 个。可通过命令栏或侧栏中的归档视图搜索。",
+        "reopen": "重新打开上次归档的标签页"
+      }
+    },
+    "getting_around": {
+      "title": "导航",
+      "new_tab_opens": {
+        "label": "新建标签页时打开",
+        "hint": "打开命令栏，或将 {name} 的新标签页作为“今天”标签页打开。无痕空间和未安装 {name} 的个人资料所属空间仍使用命令栏。",
+        "hint_several": "打开命令栏，或将空间所用个人资料中的扩展新标签页作为“今天”标签页打开：{names}。无痕空间和未安装相关扩展的个人资料所属空间仍使用命令栏。",
+        "command_bar": "命令栏",
+        "extension": "扩展的新标签页",
+        "named_in": "{profile} 中的 {name}"
+      },
+      "new_tabs": {
+        "label": "新标签页的位置",
+        "hint": "在“今天”列表的顶部或底部放置新标签页及“新建标签页”入口。恢复或取消固定的标签页始终放在顶部。",
+        "top": "顶部",
+        "bottom": "底部"
+      },
+      "ctrl_tab": {
+        "label": "{ctrl}+Tab 的标签页切换顺序",
+        "hint": "按最近使用顺序会切换到上一个使用的标签页；按侧栏顺序则从上到下逐项切换。",
+        "hint_help": "按最近使用顺序切换时，按住 {ctrl} 并继续按 Tab 可回到更早使用的标签页。",
+        "recent": "按最近使用顺序",
+        "sidebar": "按侧栏顺序"
+      },
+      "library": {
+        "label": "点按归档按钮时打开",
+        "hint": "将指针停在侧栏左下角的归档按钮上，可查看书签、历史记录、下载和归档。有下载进行时，点按会打开下载列表。",
+        "archive": "归档",
+        "downloads": "下载",
+        "bookmarks": "书签",
+        "history": "历史记录"
+      }
+    }
+  },
+  "times": {
+    "minutes_other": "{count} 分钟",
+    "hours_other": "{count} 小时",
+    "days_other": "{count} 天",
+    "years_other": "{count} 年",
+    "never": "永不"
+  },
+  "retention": {
+    "custom": "自定义…",
+    "days": "天数",
+    "days_unit": "天",
+    "invalid": "未保存：请输入 1 到 {max} 之间的天数。"
+  },
+  "search": {
+    "engine": {
+      "label": "搜索引擎",
+      "hint": "只有发起搜索时才会向它发送请求。",
+      "own": "自定义地址"
+    },
+    "custom": {
+      "label": "自定义搜索地址",
+      "hint": "用 %s 表示搜索词的位置。地址须以 https:// 开头并包含 %s 才会生效。",
+      "invalid": "未保存：地址须以 https:// 开头并包含 %s。"
+    },
+    "sites": {
+      "label": "站内搜索",
+      "hint": "在命令栏输入关键词，按空格或 Tab，再输入搜索内容。例如，“gh rust”会在 GitHub 上搜索 rust。用 %s 表示搜索词的位置。",
+      "keyword_placeholder": "关键词",
+      "keyword": "关键词",
+      "name": "名称",
+      "address": "搜索地址",
+      "remove": "移除“{name}”",
+      "site_search": "站内搜索",
+      "bad_keyword": "关键词最多 20 个字符，只能由字母、数字、连字符或下划线组成，不能包含空格。",
+      "keyword_taken": "其他网站已使用此关键词。",
+      "no_name": "请输入名称。",
+      "bad_address": "地址须以 https:// 开头并包含 %s。",
+      "add": "添加网站"
+    }
+  },
+  "extensions": {
+    "inside_pages": {
+      "title": "网页内",
+      "chrome_toolbar": {
+        "label": "在网页内显示 Chrome 工具栏",
+        "hint": "在每个网页上方显示 Chromium 自带的工具栏和扩展按钮。对之后加载的标签页生效。"
+      }
+    },
+    "unpacked": {
+      "title": "未打包的扩展",
+      "keep": {
+        "label": "关闭开发者模式后仍启用未打包的扩展",
+        "hint": "关闭开发者模式后，未打包的扩展仍会启用，包括其他程序放入此个人资料的扩展。重新启动 Magnetite 后生效。",
+        "hint_help": "Manifest V2 扩展只能以未打包形式加载。通常，Chromium 会在开发者模式关闭时停用未打包的扩展。"
+      }
+    }
+  },
+  "developer": {
+    "dock": {
+      "label": "开发者工具打开位置",
+      "hint": "按 F12 或从网站面板打开。停靠的工具会在窗口内紧邻网页显示。",
+      "right": "网页右侧",
+      "bottom": "网页下方",
+      "window": "独立窗口"
+    },
+    "bar": {
+      "label": "为本地网页显示开发者工具栏",
+      "hint": "在本机提供的网页（localhost、127.0.0.1）的地址下方显示一行开发者工具。",
+      "hint_help": "工具栏会显示项目名称和控制台错误数，并提供控制台、元素选择器、网络面板及重置网页的快捷入口。"
+    },
+    "hosts": {
+      "label": "同样视为本地的主机",
+      "hint": "也显示开发者工具栏的主机，每行一个。例如 staging.example.org 或匹配所有 .test 子域名的 *.test。通过快捷键重置这些网站时不会清除其数据。"
+    }
+  },
+  "data": {
+    "browsing": {
+      "title": "浏览数据",
+      "history": {
+        "label": "历史记录保留时间",
+        "hint": "保存访问过的网页标题和时间，方便日后查找。历史记录仅保存在本机，不会同步。",
+        "hint_help": "最多保留最近 {limit} 条。无痕个人资料不记录历史。",
+        "none": "不保留历史记录"
+      },
+      "visited": {
+        "label": "访问过的网页",
+        "hint": "所有个人资料目前共 {number} 条。历史记录视图仅显示当前个人资料的记录，可在其中逐条移除。",
+        "clear": "清除历史记录…",
+        "clear_all": "清除全部历史记录",
+        "show": "显示历史记录"
+      },
+      "site_data": {
+        "label": "Cookie、网站数据和缓存",
+        "hint": "删除网站在本机存储的数据。删除 Cookie 会使你退出网站的登录状态。",
+        "hint_help": "可清除最近一小时或全部时间的数据。打开的是 Chromium 自带的对话框，其中的历史记录与上方的 Magnetite 历史记录分开管理。",
+        "delete": "删除…",
+        "failed": "无法为该个人资料打开对话框。请重新选择。"
+      }
+    },
+    "import": {
+      "title": "导入",
+      "bookmarks": {
+        "label": "书签文件",
+        "hint": "书签文件的导入和导出位于“书签”中。",
+        "open": "打开书签"
+      }
+    },
+    "tracking": {
+      "title": "跨网站跟踪",
+      "hint": "始终开启：嵌入网页的第三方内容所保存的非 Cookie 数据按访问的网站分别存储，缓存和网络连接也按网站隔离。",
+      "third_party_cookies": {
+        "label": "阻止第三方 Cookie",
+        "hint": "广告、分享按钮等来自其他网站的嵌入内容无法获取可跨网站共享的 Cookie。",
+        "hint_help": "这些内容无法通过共享 Cookie 跨网站识别你，但仍可使用仅限当前网站的 Cookie。仅用于跳转的网站会被清除其存储数据。嵌入式登录或评论区可能会请求访问自己的 Cookie。本设置适用于所有个人资料，但不适用于系统网页引擎打开的页面。",
+        "refused": "Chromium 未接受此更改（设置受扩展或策略控制），已保留原设置。"
+      }
+    },
+    "told": {
+      "title": "向网站传达的隐私偏好",
+      "gpc": {
+        "label": "要求网站不要出售或共享我的数据",
+        "hint": "全局隐私控制：向网站发送的每个请求都会携带此信号。",
+        "hint_help": "网页脚本也可以读取此信号。部分地区的法律要求网站尊重该信号，实际处理取决于网站。"
+      }
+    },
+    "talks": {
+      "title": "Magnetite 会连接哪些服务",
+      "hint": "除此之外，Magnetite 不会传出其他数据：不收集遥测或使用数据，也无需账号。",
+      "sites": {
+        "name": "你打开的网站",
+        "what": "以及网页加载的其他内容，已拦截的广告请求除外。"
+      },
+      "services": {
+        "name": "你连接的服务",
+        "what": "包括同步服务器和智能文件夹使用的服务器。"
+      },
+      "filter_lists": {
+        "name": "过滤列表发布者",
+        "what": "每四天获取一次你选择的广告拦截列表。"
+      },
+      "github": {
+        "what": "用于启动时及之后每五小时检查一次更新。可在“关于”中关闭。由系统软件包管理更新时不会发起此检查。"
+      },
+      "components": {
+        "name": "Google 组件服务器",
+        "what": "Chromium 从中下载用于受保护视频的 Widevine 模块和证书列表。"
+      },
+      "password_check": {
+        "name": "Google 密码检查服务",
+        "what": "仅在开启“密码出现在泄露事件中时提醒我”后，发送登录密码的加密片段。"
+      }
+    },
+    "computer": {
+      "title": "本机",
+      "where": {
+        "label": "数据保存位置",
+        "hint": "侧栏、归档和设置保存在 state.json 中，历史记录保存在 history.json 中。Chromium 的个人资料数据（Cookie、缓存、扩展）保存在旁边的 cef 文件夹中。",
+        "copy_failed": "无法复制",
+        "open_failed": "无法打开",
+        "open_hint": "在文件管理器中显示该文件夹"
+      },
+      "mock_keychain": {
+        "label": "开发模式：Cookie 使用固定密钥",
+        "hint": "此数据文件夹正在使用 --mock-keychain。Chromium 使用内置测试密钥加密 Cookie 和已保存的密码，而非使用 macOS 钥匙串。因此，能读取此文件夹的程序也能读取这些数据。此设置适用于开发环境，签名发布版使用钥匙串。"
+      }
+    }
+  },
+  "network": {
+    "dns": {
+      "title": "DNS",
+      "system": {
+        "label": "使用系统 DNS",
+        "hint": "查询网站地址时使用系统解析器，与其他应用一样遵循系统缓存、VPN、hosts 文件和 DNS 配置。",
+        "hint_help": "默认使用 Chromium 的 DNS 客户端，并在 DNS 服务器支持时自动切换到加密 DNS。开启此选项后，Magnetite 仍会缓存查询结果最多一分钟。加密客户端问候（ECH）依赖 Chromium 自行查询 DNS，因此将停用。",
+        "refused": "Chromium 未接受更改，已保留原设置。"
+      },
+      "clear": {
+        "label": "清除 DNS 缓存",
+        "hint": "清除 Magnetite 查询过的地址，以便下次连接网站时重新查询。",
+        "hint_help": "已建立的连接（如正在进行的下载）会继续使用原地址，直到连接关闭。",
+        "button": "立即清除",
+        "cleared": "已清除",
+        "failed": "未清除"
+      }
+    }
+  },
+  "appearance": {
+    "colours": {
+      "indigo": "靛蓝色",
+      "blue": "蓝色",
+      "teal": "蓝绿色",
+      "green": "绿色",
+      "lime": "黄绿色",
+      "yellow": "黄色",
+      "orange": "橙色",
+      "red": "红色",
+      "pink": "粉色",
+      "purple": "紫色",
+      "graphite": "石墨色",
+      "any": "自定义颜色",
+      "none": "无颜色"
+    },
+    "effects": {
+      "none": "无",
+      "grain": "颗粒感",
+      "glow": "辉光",
+      "aurora": "极光",
+      "fade": "渐隐"
+    },
+    "picture": {
+      "choose": "选择图片…",
+      "change": "更改…",
+      "unreadable": "无法读取这张图片",
+      "too_detailed": "这张图片细节过多，不适合作为图标"
+    },
+    "space": {
+      "colour": {
+        "label": "颜色",
+        "hint": "为侧栏着色，并在分屏中勾勒当前网页的边框。颜色会随空间同步。"
+      },
+      "strength": {
+        "label": "颜色浓度",
+        "hint": "调整窗口显示空间颜色的强度。"
+      },
+      "background": {
+        "label": "背景",
+        "hint": "将空间颜色应用于整个窗口，或在侧栏各项下方显示自己的背景图片。",
+        "yours": "自选图片"
+      },
+      "empty": {
+        "label": "空白窗口",
+        "hint": "此空间没有打开标签页时显示的窗口背景图片。未设置时显示标志。"
+      }
+    },
+    "text_sample": {
+      "text": "此字号的示例文字",
+      "now": "现在",
+      "new": "新"
+    },
+    "window": {
+      "title": "窗口",
+      "hint": "对所有空间生效。"
+    },
+    "layout": {
+      "label": "布局",
+      "hint": "设置后退、前进、地址和扩展按钮的位置：侧栏顶部或横跨窗口的顶栏。使用顶栏时还可将侧栏放在右侧。",
+      "sidebar": "侧栏",
+      "top_bar": "顶栏",
+      "top_bar_right": "顶栏，侧栏在右侧"
+    },
+    "slim_icons": {
+      "label": "图标大小",
+      "hint": "调整图标大小，侧栏宽度会随之改变。",
+      "very_small": "很小",
+      "small": "小",
+      "medium": "中",
+      "large": "大"
+    },
+    "slim_sidebar": {
+      "label": "精简侧栏",
+      "hint": "只显示收藏、标签页和文件夹的图标，让网页有更多空间。悬停显示名称，右键点按在旁边打开菜单。"
+    },
+    "extension_bar": {
+      "label": "扩展栏",
+      "hint": "在地址下方单独显示一行已固定的扩展，并提供列出其他扩展的按钮。扩展图标会从上方移到这一行。"
+    },
+    "frame": {
+      "label": "网页边框",
+      "hint": "设置网页与窗口边缘的间距和网页圆角。关闭后网页将铺满窗口。",
+      "always": "始终",
+      "windowed": "全屏时隐藏",
+      "never": "永不"
+    },
+    "text_size": {
+      "label": "文字大小",
+      "hint": "适用于侧栏、命令栏和内置页面。网页可以用 {zoom_in} 和 {zoom_out} 单独缩放。"
+    },
+    "page_zoom": {
+      "label": "网页缩放",
+      "hint": "网站的默认缩放比例，手动缩放后使用新比例。更改在下次启动 Magnetite 后生效。"
+    },
+    "density": {
+      "label": "密度",
+      "hint": "侧栏各行的高度和间距。",
+      "compact": "紧凑",
+      "comfortable": "舒适",
+      "spacious": "宽松"
+    },
+    "sidebar_width": {
+      "label": "侧栏宽度",
+      "hint": "网页会占用窗口的其余空间。"
+    },
+    "hover_delay": {
+      "label": "侧栏悬停延迟",
+      "hint": "设置指针在窗口边缘停留多久后展开隐藏的侧栏。适当延迟可避免移向相邻窗口或显示器时误触。"
+    },
+    "colours_link": {
+      "label": "颜色与背景",
+      "hint": "每个空间都有独立的颜色和背景，可在“设置 → 空间”中更改。",
+      "open": "打开空间设置"
+    },
+    "notifications": {
+      "label": "通知",
+      "hint": "选择消息、下载和权限请求在页面中的显示位置。",
+      "top_left": "左上角",
+      "top_right": "右上角",
+      "bottom_left": "左下角",
+      "bottom_right": "右下角"
+    }
+  },
+  "shortcuts": {
+    "groups": {
+      "tabs": "标签页",
+      "windows": "窗口与空间",
+      "page": "网页",
+      "magnetite": "Magnetite",
+      "developer": "开发者"
+    },
+    "actions": {
+      "new_tab": "新建标签页、搜索或执行命令",
+      "new_isolated_tab": "新建隔离标签页",
+      "focus_address": "编辑地址",
+      "close_tab": "关闭标签页并移到归档",
+      "reopen_closed": "重新打开上次关闭的标签页",
+      "next_tab": "下一个标签页",
+      "prev_tab": "上一个标签页",
+      "toggle_pin": "固定或取消固定标签页",
+      "new_split": "分屏",
+      "new_window": "新建窗口",
+      "close_window": "关闭窗口",
+      "new_space": "新建空间",
+      "private_space": "无痕空间",
+      "close_private_space": "关闭无痕空间",
+      "hide_private_space": "隐藏无痕空间",
+      "next_space": "下一个空间",
+      "prev_space": "上一个空间",
+      "space_picker": "显示所有空间以便切换",
+      "toggle_sidebar": "显示或隐藏侧栏",
+      "web_panel": "打开或关闭网页面板",
+      "site_panel": "网站控制",
+      "copy_link": "复制链接",
+      "capture": "截取网页",
+      "find": "在网页内查找",
+      "find_next": "下一个匹配项",
+      "find_previous": "上一个匹配项",
+      "print": "打印网页",
+      "history": "历史记录",
+      "downloads": "下载",
+      "settings": "设置",
+      "toggle_dev_tools": "开发者工具",
+      "dev_console": "控制台",
+      "dev_picker": "选择元素",
+      "dev_network": "网络",
+      "dev_reset": "重置网页（绕过缓存重新加载）"
+    },
+    "conflict": {
+      "label": "当网页使用相同快捷键时",
+      "hint": "可为每个快捷键设置网页获得焦点时由谁优先处理。",
+      "hint_help": "“Magnetite 优先”表示网页不会收到该组合键。“网页优先”表示网页应用可先行处理，只有网页未使用时才会执行浏览器命令。"
+    },
+    "first": {
+      "label": "“{action}”快捷键的处理优先级",
+      "magnetite": "Magnetite 优先",
+      "page": "网页优先",
+      "magnetite_hint": "网页不会收到此组合键",
+      "page_hint": "网页可以使用此组合键；若未使用，则执行浏览器命令"
+    },
+    "reset": {
+      "title": "恢复为 {keys}，{first}",
+      "no_keys": "无快捷键",
+      "page_first": "网页优先"
+    },
+    "go_to_space": "前往“{space}”",
+    "the_space": "该空间",
+    "recording": "请按下新组合键，按 Esc 取消",
+    "unused": "{keys}，此处不可用",
+    "unused_hint": "此组合键已由设备保留，或已被其他程序占用",
+    "no_keys": "无快捷键",
+    "remove_hint": "清除快捷键",
+    "taken": "{keys} 已用于“{name}”。继续后，原命令将失去此快捷键。",
+    "use_here": "改用于此命令",
+    "commands_other": "{count} 个命令",
+    "sites": {
+      "title": "对所有快捷键均有优先权的网站",
+      "hint": "适用于编辑器等自带许多快捷键的网页应用。每个快捷键单独设置的优先级在这些网站上不生效。",
+      "hint_help": "可在此处添加网站，或在当前网页的网站面板（地址左侧的按钮）中开启。",
+      "add_label": "要添加的网站",
+      "add": "添加网站",
+      "remove_hint": "恢复使用各快捷键自身的优先级"
+    },
+    "spaces": {
+      "title": "空间",
+      "hint": "直接前往指定空间的快捷键。前九个空间也可使用与位置对应的数字键。",
+      "count_other": "{count} 个空间"
+    },
+    "reset_all": {
+      "label": "重置所有快捷键",
+      "hint": "修改后的快捷键会同步到其他设备；空间专属快捷键会随空间同步。",
+      "hint_help": "重新加载、后退、前进、缩放、通过数字选择标签页或空间，以及全局快速搜索，均保留原有快捷键。",
+      "title": "将所有网站上的快捷键和处理优先级恢复为默认设置，并清除空间专属快捷键",
+      "button": "全部重置"
+    }
+  },
+  "keys": {
+    "ctrl": "Ctrl",
+    "alt": "Alt",
+    "shift": "Shift",
+    "space": "空间",
+    "tab": "标签页",
+    "enter": "Enter",
+    "backspace": "Backspace",
+    "delete": "删除",
+    "left": "左方向键",
+    "right": "右方向键",
+    "up": "上方向键",
+    "down": "下方向键",
+    "page_up": "PageUp",
+    "page_down": "PageDown",
+    "home": "Home",
+    "end": "End"
+  },
+  "pick": {
+    "nothing": "未选择"
+  }
+}

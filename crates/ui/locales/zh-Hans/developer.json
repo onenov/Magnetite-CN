@@ -1,0 +1,111 @@
+{
+  "emulation": {
+    "title": "模拟网页环境",
+    "colours": "配色",
+    "system": "跟随系统",
+    "light": "浅色",
+    "dark": "深色",
+    "network": "网络",
+    "online": "在线",
+    "slow": "低速",
+    "offline": "离线",
+    "reduced_motion": "减弱动态效果",
+    "print": "打印样式",
+    "print_hint": "网页的打印效果",
+    "slow_cpu": "低速处理器",
+    "slow_cpu_hint": "速度降至四分之一",
+    "no_cache": "禁用缓存",
+    "no_cache_hint": "每次请求都直接访问服务器",
+    "show_as_is": "按实际环境显示网页",
+    "labels": {
+      "dark": "深色",
+      "light": "浅色",
+      "reduced_motion": "减弱动态效果",
+      "print": "打印",
+      "offline": "离线",
+      "slow_network": "低速网络",
+      "slow_cpu": "低速 CPU",
+      "no_cache": "禁用缓存",
+      "time_zone": "{place}时间"
+    }
+  },
+  "time_zone": {
+    "title": "网页时区",
+    "this_computer": "使用本机时区",
+    "places": {
+      "los_angeles": "洛杉矶",
+      "new_york": "纽约",
+      "sao_paulo": "圣保罗",
+      "london": "伦敦",
+      "berlin": "柏林",
+      "dubai": "迪拜",
+      "kolkata": "加尔各答",
+      "shanghai": "上海",
+      "tokyo": "东京",
+      "sydney": "悉尼",
+      "auckland": "奥克兰"
+    }
+  },
+  "bar": {
+    "waiting": "正在等待 {address}",
+    "waiting_hint": "当该地址开始提供服务时，网页会自动加载",
+    "serves": "{project} 为 {host} 提供服务",
+    "picker": "选择元素",
+    "console": "控制台",
+    "console_errors_other": "控制台中有 {count} 个错误",
+    "console_errors_label_other": "控制台，{count} 个错误",
+    "network": "网络",
+    "shown_as": "当前模拟环境：{list}",
+    "show_as": "模拟网页环境…",
+    "show_as_label": "模拟网页环境",
+    "time_zone_on": "网页使用{place}时间（{zone}）",
+    "time_zone_on_label": "时区：{place}",
+    "time_zone": "网页时区…",
+    "time_zone_label": "网页时区",
+    "responsive": "响应式分屏",
+    "responsive_start": "响应式分屏：并排查看同一网址的当前页面和手机版",
+    "responsive_end": "结束响应式分屏并关闭手机视图",
+    "capture_set": "多尺寸对照图",
+    "capture_set_hint": "将网页在手机、平板和电脑尺寸下的浅色与深色效果合成一张图",
+    "record": "录制网页",
+    "record_hint": "将网页录制为视频",
+    "record_end": "结束录制（已录制 {elapsed}）",
+    "record_end_hint": "结束录制并将视频保存到下载文件夹",
+    "clear": "清除网站数据并重新加载",
+    "clear_hint": "清除此网站的 Cookie、存储、缓存和服务工作线程，然后重新加载网页",
+    "reload": "绕过缓存重新加载",
+    "reload_hint": "绕过缓存重新加载网页，保留 Cookie 和存储数据"
+  },
+  "device": {
+    "window_title": "设备",
+    "responsive": "响应式",
+    "groups": {
+      "phones": "手机",
+      "tablets": "平板电脑",
+      "computers": "电脑"
+    },
+    "presets": {
+      "laptop": "笔记本电脑",
+      "desktop": "台式电脑"
+    },
+    "dimensions": "尺寸",
+    "size_hint": "宽 × 高（CSS 像素）",
+    "size_fixed_hint": "设备使用固定尺寸，响应式模式可自定义尺寸",
+    "width": "宽度",
+    "height": "高度",
+    "rotate": "旋转",
+    "zoom": "缩放",
+    "fit": "适应窗口",
+    "network": "网络",
+    "throttle": {
+      "none": "不限速",
+      "fast4g": "高速 4G",
+      "slow4g": "低速 4G",
+      "offline": "离线"
+    },
+    "save_data_hint": "向网站发送的 Save-Data 省流量提示",
+    "save_data_on": "Save-Data：开",
+    "save_data_off": "Save-Data：关",
+    "end": "退出设备模式"
+  }
+}

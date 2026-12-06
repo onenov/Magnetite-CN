@@ -1,0 +1,294 @@
+{
+  "header": {
+    "keep_open": "保持侧栏展开",
+    "hide": "隐藏侧栏",
+    "forward": "前进",
+    "reload": "重新加载"
+  },
+  "window": {
+    "minimize": "最小化",
+    "full_screen": "全屏"
+  },
+  "peek": {
+    "label": "预览",
+    "keep": "保留",
+    "keep_as_tab": "保留为标签页",
+    "open_in_split": "在分屏中打开"
+  },
+  "space": {
+    "change_icon": "更改图标",
+    "options": "空间选项",
+    "hide_private": "隐藏无痕空间",
+    "close_private": "关闭无痕空间",
+    "profile": "此空间使用的个人资料：{name}"
+  },
+  "space_menu": {
+    "settings": "空间设置…",
+    "new_folder": "新建文件夹",
+    "new_profile": "为此空间新建个人资料…",
+    "delete": "删除空间…",
+    "delete_confirm": "再次点按以删除空间",
+    "why_last": "无法删除唯一的空间"
+  },
+  "profile": {
+    "fallback": "个人资料",
+    "new": "新建个人资料…"
+  },
+  "today": {
+    "clear_title": "归档所有“今天”标签页",
+    "clear_private_title": "关闭所有无痕标签页",
+    "clear_others_title": "归档其他“今天”标签页",
+    "clear_private_others_title": "关闭其他无痕标签页",
+    "new_tab_title": "新建标签页",
+    "new_private_tab_title": "新建无痕标签页",
+    "new_private_tab": "新建无痕标签页",
+    "hide_pinned": "隐藏固定标签页",
+    "show_pinned_tabs_other": "{count} 个标签页",
+    "show_pinned_folders_other": "{count} 个文件夹",
+    "show_pinned_both": "{tabs}、{folders}",
+    "hide_pinned_title": "隐藏此空间的固定标签页",
+    "show_pinned_title": "显示此空间的固定标签页"
+  },
+  "new_menu": {
+    "label": "新建",
+    "open": "新建…",
+    "close": "关闭菜单",
+    "space": "新建空间",
+    "private_space": "无痕空间",
+    "folder": "新建文件夹",
+    "smart_folder": "新建智能文件夹",
+    "split": "新建分屏",
+    "private_tab": "新建无痕标签页",
+    "isolated_tab": "新建隔离标签页"
+  },
+  "tab_menu": {
+    "reload": "重新加载",
+    "share": "分享…",
+    "copy_link": "复制链接",
+    "pin": "固定标签页",
+    "unpin": "取消固定标签页",
+    "back_to_pinned": "返回固定网页",
+    "add_to_favorites": "加入收藏",
+    "remove_from_favorites": "从收藏中移除",
+    "add_to_bookmarks": "加入书签",
+    "move_to_bookmarks": "移到书签",
+    "keep_active": "保持活跃",
+    "preserve_data": "保留数据",
+    "preserve_data_hint": "关闭或重启后保留此隔离标签页的登录状态和网站数据。关闭此选项后，数据会随标签页一并删除。",
+    "open_as_panel": "作为面板打开",
+    "mobile_view": "移动版视图",
+    "open_in_split": "在分屏中打开",
+    "remove_from_split": "从分屏中移除",
+    "separate_all": "拆分所有标签页",
+    "duplicate": "创建标签页副本",
+    "use_page_title": "使用网页标题",
+    "duplicate_favorite": "创建收藏副本",
+    "new_profile": "为此收藏新建个人资料…",
+    "show_in_every_space": "在所有空间中显示",
+    "show_only_in": "仅在“{space}”中显示",
+    "move_to": "移到“{space}”",
+    "move_to_space": "移到空间",
+    "find_space": "查找空间…",
+    "no_space": "没有该名称的空间",
+    "archive": "归档",
+    "archive_more": "归档更多标签页",
+    "close_more": "关闭更多标签页",
+    "others": "所有其他标签页",
+    "above": "上方的标签页",
+    "below": "下方的标签页",
+    "selected_reload_other": "重新加载 {count} 个标签页",
+    "selected_copy_links_other": "复制 {count} 个链接",
+    "selected_pin_other": "固定 {count} 个标签页",
+    "selected_unpin_other": "取消固定 {count} 个标签页",
+    "selected_add_to_favorites": "加入收藏",
+    "selected_add_to_bookmarks": "加入书签",
+    "selected_new_folder_other": "将 {count} 个标签页放入新文件夹",
+    "selected_archive_other": "归档 {count} 个标签页",
+    "selected_close_other": "关闭 {count} 个标签页",
+    "selected_remove_from_pinned_other": "从固定标签页中移除 {count} 个标签页",
+    "selected_delete_folders_other": "删除 {count} 个文件夹并保留其中的标签页",
+    "remove_from_pinned": "从固定标签页中移除",
+    "profile": "个人资料",
+    "shows_in": "显示位置",
+    "every_space": "所有空间",
+    "why": {
+      "no_page": "未加载网页",
+      "at_pinned_page": "已位于固定时的网页",
+      "split_full": "分屏最多可显示四个网页",
+      "no_panel": "仅适用于作为面板打开的标签页"
+    }
+  },
+  "tab_row": {
+    "back_to_home": "返回 {host}（固定网页）",
+    "back_to_home_label": "返回固定网页 {host}",
+    "mute": "将标签页静音",
+    "unmute": "取消标签页静音",
+    "shared": "正在共享此标签页",
+    "shared_label": "正在共享",
+    "console_errors_other": "控制台中有 {count} 个错误",
+    "console_errors_label_other": "{count} 个控制台错误",
+    "unread_other": "{count} 条未读",
+    "web_panel": "作为网页面板打开",
+    "kept_active": "保持活跃：此标签页不会被卸载",
+    "kept_active_label": "已设为保持活跃",
+    "share_instead": "改为共享此标签页",
+    "archive": "归档",
+    "unload": "卸载网页并保留标签页",
+    "isolated_forgotten": "隔离标签页：Cookie 和存储独立于其他标签页，关闭后会清除",
+    "isolated_kept": "隔离标签页：Cookie 和存储独立于其他标签页，关闭后仍会保留"
+  },
+  "favorites": {
+    "panel": "面板",
+    "shared": "正在共享",
+    "rename_label": "收藏“{name}”的名称"
+  },
+  "snooze": {
+    "button": "稍后处理",
+    "in_hours_other": "{count} 小时后",
+    "this_evening": "今晚",
+    "tomorrow": "明天",
+    "next_week": "下周",
+    "custom": "自定义…",
+    "custom_title": "选择日期和时间",
+    "forever": "永久",
+    "forever_title": "直到你在文件夹的暂缓项目中将其恢复",
+    "until_label": "暂缓至",
+    "snoozed": "已暂缓",
+    "snoozed_until": "已暂缓至 {time}",
+    "wake_now": "立即恢复",
+    "show_snoozed_other": "显示 {count} 个暂缓项目",
+    "hide_snoozed_other": "隐藏 {count} 个暂缓项目"
+  },
+  "folder_menu": {
+    "copy_share_link": "复制分享链接",
+    "turn_on": "在此设备上开启",
+    "refresh": "立即刷新",
+    "smart_settings": "智能文件夹设置…",
+    "rename": "重命名文件夹",
+    "change_icon": "更改图标…",
+    "collapse": "折叠",
+    "expand": "展开",
+    "stop_updating": "停止更新（保留标签页）",
+    "delete_with_items": "删除文件夹及其内容",
+    "new_folder_inside": "在此新建子文件夹",
+    "make_smart": "转换为智能文件夹…",
+    "add_to_bookmarks": "加入书签",
+    "move_to_bookmarks": "移到书签",
+    "delete_keep_tabs": "删除文件夹（保留标签页）"
+  },
+  "folder_row": {
+    "smart": "智能文件夹",
+    "smart_updated": "智能文件夹 · 更新于 {ago}",
+    "refreshing": "正在刷新",
+    "error": "{error} 点按以打开设置。",
+    "error_label": "智能文件夹出现问题",
+    "new_items": "新项目"
+  },
+  "split_menu": {
+    "pin": "固定分屏",
+    "unpin": "取消固定分屏",
+    "add_to_favorites": "将分屏加入收藏",
+    "even_out": "均分窗格大小",
+    "grid": "以网格排列"
+  },
+  "split_drop": {
+    "window_title": "分屏",
+    "tab": "标签页",
+    "move_here": "将“{title}”移到此处",
+    "open_here": "在此处打开“{title}”",
+    "swap_with": "交换“{title}”和“{other}”的位置",
+    "swap_with_this_page": "交换“{title}”和当前页面的位置",
+    "full": "分屏最多可显示四个网页"
+  },
+  "device_tab": {
+    "hint": "已在 {device} 上打开。点按可在此继续浏览。",
+    "label": "已在 {device} 上打开",
+    "open_here": "在此设备上打开"
+  },
+  "extensions": {
+    "title": "扩展",
+    "more": "更多扩展",
+    "manage": "管理扩展",
+    "options": "选项",
+    "manage_extension": "管理扩展",
+    "remove_from_sidebar": "从侧栏中移除",
+    "remove_from_top_bar": "从顶栏中移除"
+  },
+  "media": {
+    "previous": "上一首",
+    "next": "下一首",
+    "play": "播放",
+    "pause": "暂停",
+    "mute": "静音",
+    "unmute": "取消静音",
+    "picture_in_picture": "画中画",
+    "back_into_page": "返回网页内播放"
+  },
+  "library_button": {
+    "label": "书签、历史记录、下载、归档与设置",
+    "downloading": "正在下载 {name}",
+    "downloading_files_other": "正在下载 {count} 个文件",
+    "bookmarks": "书签",
+    "history": "历史记录",
+    "downloads": "下载",
+    "archive": "归档",
+    "running_other": "{count} 项进行中"
+  },
+  "space_picker": {
+    "label": "前往空间",
+    "placeholder": "前往空间…",
+    "current": "当前",
+    "go_hint": "{key} 前往空间",
+    "no_match": "没有该名称的空间",
+    "keys_hint": "空间快捷键：设置 → 快捷键"
+  },
+  "switcher": {
+    "label": "按最近使用顺序排列标签页"
+  },
+  "resizer": {
+    "label": "侧栏宽度",
+    "title": "拖动以调整侧栏宽度，连按两下以重置"
+  },
+  "panel_grip": {
+    "label": "网页面板宽度",
+    "title": "拖动以调整面板大小，连按两下以重置"
+  },
+  "icon_picker": {
+    "default": "默认图标"
+  },
+  "glyphs": {
+    "bolt": "闪电",
+    "home": "家",
+    "briefcase": "公文包",
+    "book": "书籍",
+    "code": "代码",
+    "globe": "地球",
+    "heart": "爱心",
+    "star": "星形",
+    "music": "音乐",
+    "cart": "购物车",
+    "camera": "摄像头",
+    "flask": "烧瓶",
+    "leaf": "叶子",
+    "flame": "火焰",
+    "chat": "聊天",
+    "wrench": "扳手",
+    "compass": "指南针",
+    "folder": "文件夹",
+    "plane": "飞机",
+    "gamepad": "游戏手柄",
+    "shield": "盾牌",
+    "medical": "医疗",
+    "github": "GitHub",
+    "diamond": "菱形",
+    "circle": "圆形",
+    "square": "正方形",
+    "triangle": "三角形"
+  },
+  "time": {
+    "just_now": "刚刚",
+    "minutes_ago": "{minutes} 分钟前",
+    "hours_ago": "{hours} 小时前",
+    "days_ago_other": "{count} 天前"
+  }
+}

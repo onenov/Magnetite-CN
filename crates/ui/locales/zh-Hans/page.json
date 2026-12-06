@@ -1,0 +1,185 @@
+{
+  "top_bar": {
+    "hide_sidebar": "隐藏侧栏",
+    "show_sidebar": "显示侧栏",
+    "back": "后退（{keys}）",
+    "forward": "前进（{keys}）",
+    "reload": "重新加载（{keys}）",
+    "peek": "<muted>预览 · </muted>{title}",
+    "keep": "保留",
+    "keep_title": "保留为标签页（{keys}）",
+    "open_split": "在分屏中打开",
+    "close_peek": "关闭（Esc）",
+    "minimize": "最小化",
+    "maximize": "最大化"
+  },
+  "site_state": {
+    "camera_and_microphone": "正在使用摄像头和麦克风",
+    "camera": "正在使用摄像头",
+    "microphone": "正在使用麦克风",
+    "shared": "正在共享此标签页",
+    "cert_problem": "证书异常",
+    "not_encrypted": "未加密",
+    "zoom": "缩放 {percent}%",
+    "muted": "静音状态"
+  },
+  "address": {
+    "empty": "搜索或输入网址",
+    "site_controls": "网站控制",
+    "site_controls_with": "网站控制：{states}",
+    "label": "地址：{url}。编辑{keys}",
+    "copy_link_label": "复制链接{keys}。右键点按查看更多选项。",
+    "copy_original_short": "复制原始链接"
+  },
+  "copy_menu": {
+    "link": "复制链接",
+    "original": "复制原始链接",
+    "markdown": "复制为 Markdown"
+  },
+  "copy_status": {
+    "failed": "无法复制",
+    "original": "已复制原始链接",
+    "markdown": "已复制为 Markdown",
+    "removed_other": "已复制，已移除 {count} 个跟踪参数"
+  },
+  "site_panel": {
+    "label": "{host} 的网站控制",
+    "profile": "个人资料：{name}",
+    "connection": {
+      "magnetite_page": "Magnetite 内置页面",
+      "local_file": "本地文件",
+      "encrypted": "已加密连接",
+      "unavailable": "不可用"
+    },
+    "tools": {
+      "capture": "截图",
+      "share": "共享",
+      "user_code": "用户脚本与样式",
+      "user_code_hint": "为 {host} 自定义 CSS 和 JavaScript",
+      "devtools": "开发者工具"
+    },
+    "system_engine": {
+      "note": "此页面使用系统自带的网页引擎。扩展无法读取页面或填充表单；广告拦截、全局隐私控制和开发者工具在此不可用。此网站的登录状态也与其他页面分开。",
+      "note_named": "此页面使用 {engine}（{about}）。扩展无法读取页面或填充表单；广告拦截、全局隐私控制和开发者工具在此不可用。此网站的登录状态也与其他页面分开。",
+      "open_in": "使用 {engine} 打开",
+      "open_switch": "使用 {engine} 打开此网站",
+      "open_hint": "此设置适用于整个 {site}。页面会重新加载到 {engine}（{about}）中，以播放受保护的视频。扩展无法读取页面或填充表单，广告拦截不可用，网站会要求重新登录。",
+      "always": "始终使用，以便播放视频"
+    },
+    "permissions": {
+      "title": "权限",
+      "none": "此网站尚未请求任何权限。",
+      "via": "通过 {host}",
+      "allow": "允许",
+      "ask": "询问",
+      "block": "阻止",
+      "kinds": {
+        "camera": "摄像头",
+        "microphone": "麦克风",
+        "location": "位置",
+        "notifications": "通知",
+        "popups": "弹出式窗口和重定向",
+        "clipboard": "剪贴板"
+      }
+    },
+    "this_site": "此网站",
+    "zoom": "缩放",
+    "zoom_out": "缩小",
+    "zoom_in": "放大",
+    "zoom_reset_label": "将缩放比例重置为 {percent}%",
+    "zoom_reset_title": "重置为 {percent}%",
+    "mute": "将标签页静音",
+    "unmute": "取消标签页静音",
+    "block_ads": {
+      "label": "拦截广告",
+      "switch": "在此网站上拦截广告",
+      "hint": "适用于整个 {site}。网页将重新加载。"
+    },
+    "site_shortcuts": {
+      "label": "优先使用网站快捷键",
+      "switch": "优先将快捷键交给此网站处理",
+      "hint": "适用于整个 {site}。网站可先处理 Magnetite 的快捷键；只有网站未使用该组合键时才会执行浏览器命令。用于选择标签页或空间的数字键仍由 Magnetite 处理。"
+    },
+    "dev_mode": {
+      "label": "开发者模式",
+      "hint": "为此网站显示开发者工具栏、标签页提示边框及控制台错误数",
+      "always_local": "在本机始终开启",
+      "on_for_domain": "已对该域名开启"
+    },
+    "clear_data": {
+      "button": "清除 Cookie 和网站存储…",
+      "working": "正在清除…",
+      "confirm": "将移除 <b>{domain}</b> 及其子域名的 Cookie，并清除以下来源的网站存储：",
+      "confirm_profile": "将移除个人资料“<b>{profile}</b>”中 <b>{domain}</b> 及其子域名的 Cookie，并清除以下来源的网站存储：",
+      "signed_out": "你将退出登录。本次会话未访问的网站部分可能仍保留存储数据。",
+      "clear": "清除",
+      "nothing": "没有可清除的内容：此功能仅适用于网站。",
+      "moved": "未移除任何内容：网页已不在 {domain}。",
+      "cookies": "已移除 {removed} 个 Cookie",
+      "cookies_failed": "无法移除 Cookie",
+      "storage_other": "已清除 {done}/{count} 个来源的存储",
+      "retry": "重试"
+    }
+  },
+  "capture": {
+    "window_title": "截图",
+    "click_element": "点按一个元素",
+    "element_off": "无法选择元素",
+    "element_off_hint": "冻结画面时网页发生了移动，本次截图无法选择元素",
+    "drag_region": "拖动以选择区域",
+    "visible": "可见区域",
+    "full_page": "整个网页",
+    "padding_on": "已启用留白",
+    "padding_off": "已关闭留白",
+    "context_on": "已包含上下文",
+    "context_off": "未包含上下文",
+    "context_hint": "复制图片文件时，一并将元素的选择器、标记和样式复制为文本，方便提交问题或交给编程智能体。"
+  },
+  "capture_toast": {
+    "busy": "正在截取{what}…",
+    "failed": "截图失败：{error}",
+    "dismiss": "关闭提示",
+    "dismiss_capture": "关闭截图",
+    "label": "截图，{width} × {height} 像素",
+    "cut_at": "已达到尺寸上限，网页在 {px} 像素处截断",
+    "save": "存储…",
+    "share": "分享…",
+    "retake": "重新截取",
+    "context_copied": "已复制图片文件及元素文本",
+    "copy_failed": "无法复制",
+    "saved_as": "已保存为 {name}",
+    "recording_saved": "录制的视频已保存到下载文件夹",
+    "copy_file": "复制文件"
+  },
+  "empty": {
+    "hint": "按 {keys} 打开标签页",
+    "close_panel": "关闭面板"
+  },
+  "shared": {
+    "title": "共享文件夹",
+    "add": "添加到侧栏",
+    "added": "已添加",
+    "summary_other": "共 {count} 个标签页，点按后才会打开。",
+    "unreadable": "无法读取此链接",
+    "unreadable_hint": "链接在传递过程中可能被截断，请对方重新发送。"
+  },
+  "licenses": {
+    "title": "许可证",
+    "notices": "开源软件许可证",
+    "chromium": "Chromium 许可证"
+  },
+  "find": {
+    "title": "在页面中查找",
+    "placeholder": "在页面中查找",
+    "matches": "{active}/{total}",
+    "matches_capped": "{active}/{total}+",
+    "invalid": "表达式无效",
+    "match_case": "区分大小写",
+    "whole_word": "全字匹配",
+    "diacritics": "区分变音符号（é、ü、ñ）",
+    "regex": "使用正则表达式",
+    "previous": "上一个匹配项（{keys}）",
+    "next": "下一个匹配项（{keys}）",
+    "close": "关闭（Esc）"
+  }
+}
