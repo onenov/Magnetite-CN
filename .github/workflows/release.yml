@@ -17,6 +17,7 @@ concurrency:
   group: release-${{ github.ref }}
 
 env:
+  MAGNETITE_UPDATE_PUBLIC_KEY: ${{ vars.MAGNETITE_UPDATE_PUBLIC_KEY }}
   CARGO_TERM_COLOR: always
 
 jobs:
@@ -31,7 +32,9 @@ jobs:
         with:
           persist-credentials: false
       - id: check
-        run: scripts/release/check-release.sh "$GITHUB_REF_NAME" >>"$GITHUB_OUTPUT"
+        run: |
+          test -n "$MAGNETITE_UPDATE_PUBLIC_KEY"
+          scripts/release/check-release.sh "$GITHUB_REF_NAME" >>"$GITHUB_OUTPUT"
 
   build:
     name: Package (${{ matrix.target }})

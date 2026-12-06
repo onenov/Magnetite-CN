@@ -64,7 +64,7 @@ gh secret set MAGNETITE_UPDATE_KEY --env release < ~/magnetite-update-key.pem
 gh variable set MAGNETITE_UPDATE_PUBLIC_KEY --body "<public key it printed>"
 ```
 
-Put the printed public key into the updater in `crates/app`. Keep an offline
+The portable Orevx build reads `MAGNETITE_UPDATE_PUBLIC_KEY` at compile time. Set it in the build environment. Clients read `latest.json` and its detached signature from `https://io.orevx.com/update/Browser/Magnetite/current/`. Publish the package files under `Magnetite/<version>/`. Keep an offline
 copy of the private key (a password manager), then delete the file. The script
 refuses to write it inside the repository.
 

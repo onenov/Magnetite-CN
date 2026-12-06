@@ -46,9 +46,8 @@ use sha2::{Digest, Sha256};
 /// `scripts/release/new-update-key.sh`). Empty: this build has no updates.
 const PUBLIC_KEY: &str = "d51FsDQ59WN1P85cj0UOGVCZuhCEPSJtSyUlV7DcwZg=";
 
-/// Where releases are published (the workspace `repository`); the manifest
-/// is a fixed asset of the latest release.
-const REPOSITORY: &str = env!("CARGO_PKG_REPOSITORY");
+/// Portable builds use the signed feed on the Orevx NAS.
+const PORTABLE_FEED: &str = "https://io.orevx.com/update/Browser/Magnetite/current";
 
 /// Magnetite's dnf and apt repository (`packaging/linux/magnetite.repo`,
 /// `magnetite.sources`). It also serves the manifest of the release its
@@ -145,12 +144,18 @@ impl Source {
     /// once its packages are there too.
     pub fn configured(system: bool) -> Option<Self> {
         let env = |name: &str| std::env::var(name).ok().filter(|_| cfg!(debug_assertions));
-        let key = env("MAGNETITE_UPDATE_KEY").unwrap_or_else(|| PUBLIC_KEY.to_string());
+        let key = env("MAGNETITE_UPDATE_KEY").or_else(|| {
+            if system {
+                Some(PUBLIC_KEY.to_string())
+            } else {
+                option_env!("MAGNETITE_UPDATE_PUBLIC_KEY").map(str::to_owned)
+            }
+        })?;
         let feed = env("MAGNETITE_UPDATE_FEED").or_else(|| {
             if system {
                 Some(PACKAGE_REPOSITORY.to_string())
             } else {
-                (!REPOSITORY.is_empty()).then(|| format!("{REPOSITORY}/releases/latest/download"))
+                Some(PORTABLE_FEED.to_string())
             }
         })?;
         let bytes: [u8; 32] = base64::engine::general_purpose::STANDARD
