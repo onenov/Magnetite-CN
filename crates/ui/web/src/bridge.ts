@@ -474,6 +474,9 @@ export interface DownloadPrefs {
   ask: boolean;
 }
 
+/** Light or dark (Settings → Appearance → Color mode); "system" follows the computer's setting. */
+export type ColorMode = "system" | "light" | "dark";
+
 /** How the sidebar and Magnetite's own pages look (Settings → Appearance). */
 export interface Appearance {
   /** Text size in percent, 85 to 130. */
@@ -497,6 +500,10 @@ export interface Appearance {
   notifications_corner: NotificationsCorner;
   /** How long the pointer rests at the window's edge before the hidden sidebar slides out, in ms, 0 to 1000. */
   hover_delay: number;
+  /** How close to the window's edge the pointer has to come before the hidden sidebar slides out, in points, 1 to 50; 0 leaves it to the window (8, or 3 where a page reaches the edge). */
+  hover_distance: number;
+  /** Light or dark: the system's mode, or one chosen for Magnetite and the pages it shows. Magnetite's pages follow it through `prefers-color-scheme` (`index.css`). */
+  color_mode: ColorMode;
   /** How each space looks beyond its colour, by space id; a space without an entry has `DEFAULT_LOOK`. Kept on this device. */
   looks: Record<Id, SpaceLook>;
 }
@@ -753,6 +760,7 @@ export type Command =
   | { cmd: "get_settings" }
   /** The cameras and microphones connected now. The main page alone. */
   | { cmd: "media_devices"; cameras: MediaDevice[]; microphones: MediaDevice[] }
+  | { cmd: "pages_dark"; dark: boolean }
   | { cmd: "sync_create"; server: string; invite?: string }
   | { cmd: "sync_join"; server: string; words: string }
   | { cmd: "sync_now" }
@@ -801,6 +809,8 @@ export type Command =
   | { cmd: "float_sidebar"; show: boolean; touch?: boolean }
   /** The pointer arrived at the hidden sidebar's edge or left it (Wayland's edge page); the sidebar slides out after the hover delay. */
   | { cmd: "sidebar_edge"; inside: boolean }
+  /** Settings' slider for the hover distance stands at `points` (0: Auto); with `show` the docked sidebar shows the strip along the window's edge for a moment. */
+  | { cmd: "hover_distance"; points: number; show?: boolean }
   | { cmd: "set_space_color"; id: Id; color: Color | null }
   | { cmd: "set_space_icon_image"; id: Id; data: string | null }
   | { cmd: "set_folder_icon"; id: Id; icon: string | null }
@@ -1017,6 +1027,8 @@ interface Replies {
   /** The menu the menu window shows (`menuWindow.ts`). */
   get_menu: MenuData;
   get_settings: Info;
+  /** `width`: the strip this window takes for the hover distance asked about, in points (Auto and the limits resolved). `shown`: the docked sidebar is on screen to show it. */
+  hover_distance: { width: number; shown: boolean };
   /** `error`: why these keys cannot be a shortcut; nothing changed. */
   set_shortcut: { error?: string };
   set_space_shortcut: { error?: string };
@@ -1102,6 +1114,8 @@ declare global {
       downloads: (d: { items: DownloadEntry[] }) => void;
       prompts: (p: { items: PermissionPrompt[] }) => void;
       update: (u: UpdateInfo) => void;
+      /** Settings' slider for the hover distance stands at `points`: the docked sidebar shows the strip. */
+      hoverDistance: (d: { points: number }) => void;
       panelNote: (n: PanelNote) => void;
       /** The notification panel moved between a top and a bottom corner while open. */
       panelBottom: (bottom: boolean) => void;
@@ -1310,6 +1324,7 @@ const historyOpens = signal();
 const downloads = cached(() => send({ cmd: "downloads" }).then((r) => r.items ?? []));
 const prompts = cached(() => send({ cmd: "permission_prompts" }).then((r) => r.items ?? []));
 const updates = cached(() => send({ cmd: "update_status" }).then((u) => (u.status ? u : undefined)));
+const hoverDistances = signal<number>();
 const panelNotes = cached(() => send({ cmd: "panel_note" }).then((r) => r.note ?? undefined));
 const panelBottoms = signal<boolean>();
 const captures = signal<CaptureEvent>();
@@ -1363,6 +1378,7 @@ window.__magnetite = {
   update: updates.emit,
   downloads: ({ items }) => downloads.emit(items),
   prompts: ({ items }) => prompts.emit(items),
+  hoverDistance: ({ points }) => hoverDistances.emit(points),
   panelNote: panelNotes.emit,
   panelBottom: panelBottoms.emit,
   captureReady: (info) => captures.emit({ kind: "ready", info }),
@@ -1414,7 +1430,8 @@ export const onFindFocus = findFocuses.on;
 export const subscribe = states.on;
 /** A recording is asked for (the sidebar, the top bar and the developer bar listen). */
 export const onRecord = records.on;
-/** Short messages from the app ("Split view holds up to four pages"). */
+/** The hover distance Settings' slider stands at, in points, as it moves (the docked sidebar shows the strip). */
+export const onHoverDistance = hoverDistances.on;
 /** The notification panel's short message, now (fetched on first use) and each new one. */
 export const onPanelNote = panelNotes.on;
 export const onPanelBottom = panelBottoms.on;

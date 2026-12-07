@@ -60,12 +60,16 @@ impl EngineDelegate for MagnetiteApp {
                     engine,
                     &self.with_state(|s| s.settings.appearance.clone().clamped()),
                 );
+                engine.set_color_mode(self.with_state(|s| s.settings.appearance.color_mode));
                 engine.set_page_frame(self.with_state(|s| s.settings.appearance.page_frame));
                 engine.set_notifications_corner(
                     self.with_state(|s| s.settings.appearance.notifications_corner),
                 );
                 engine.set_hover_delay(
                     self.with_state(|s| s.settings.appearance.clone().clamped().hover_delay),
+                );
+                engine.set_hover_distance(
+                    self.with_state(|s| s.settings.appearance.clone().clamped().hover_distance),
                 );
                 if toolbar {
                     engine.set_chrome_toolbar(true);
@@ -82,6 +86,9 @@ impl EngineDelegate for MagnetiteApp {
                         self.data_dir.display()
                     );
                 }
+                // In the colours of the last run, light or dark, before the
+                // first state reaches the sidebar.
+                engine.set_chrome_color(0xFF00_0000 | self.with_state(|s| s.chrome_rgb()));
                 // Where the first window was at the last run.
                 engine.create_frame(self.with_state(|s| s.placement));
                 self.reopen_windows(engine);

@@ -60,7 +60,13 @@
     "back": "后退",
     "forward": "前进",
     "show_history": "显示历史记录",
+    "show_archive": "显示归档",
     "reopen_closed_tab": "重新打开已关闭的标签页"
+  },
+  "bookmarks": {
+    "title": "书签",
+    "show_bookmarks": "显示书签",
+    "bookmark_page": "将此页加入书签"
   },
   "tabs": {
     "title": "标签页",

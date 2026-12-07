@@ -34,7 +34,7 @@
     },
     "appearance": {
       "label": "Erscheinungsbild",
-      "intro": "Wie die Seitenleiste und die eigenen Seiten von Magnetite aussehen. Websites behalten ihr eigenes Design."
+      "intro": "Wie die Seitenleiste und die eigenen Seiten von Magnetite aussehen. Websites behalten ihr eigenes Design; nur der Farbmodus gilt auch für sie."
     },
     "shortcuts": {
       "label": "Tastaturkurzbefehle",
@@ -569,6 +569,13 @@
       "title": "Fenster",
       "hint": "In jedem Space gleich."
     },
+    "color_mode": {
+      "label": "Farbmodus",
+      "hint": "Hell oder dunkel, für Magnetite und für Websites, die beides anbieten. System folgt der Einstellung deines Computers.",
+      "system": "System",
+      "light": "Hell",
+      "dark": "Dunkel"
+    },
     "layout": {
       "label": "Layout",
       "hint": "Wo Zurück, Vorwärts, Adresse und Erweiterungen erscheinen: oben in der Seitenleiste oder in einer Leiste über die ganze Fensterbreite. Mit dieser Leiste kann die Seitenleiste auch rechts stehen.",
@@ -630,6 +637,13 @@
       "label": "Verzögerung der Seitenleiste",
       "hint": "Wie lange der Mauszeiger am Fensterrand verweilen muss, bis die ausgeblendete Seitenleiste hereingleitet. Mit Verzögerung kannst du den Mauszeiger darüber hinweg zu einem Fenster oder Bildschirm daneben bewegen."
     },
+    "hover_distance": {
+      "label": "Auslösebereich der Seitenleiste",
+      "hint": "Wie nah der Mauszeiger dem Fensterrand kommen muss, bis die ausgeblendete Seitenleiste hereingleitet.",
+      "hint_help": "Automatisch sind es 8 Punkte und 3, wo eine Seite bis an den Fensterrand reicht, damit der Rand der Seite erreichbar bleibt. Unter Linux mit Wayland bemerkt eine Seite den Mauszeiger innerhalb dieses Streifens nicht, und mit dem Rahmen um die Seite ändern die äußeren 4 Punkte die Fenstergröße: Dort ist der Streifen mindestens 5 Punkte breit.",
+      "automatic": "Auto",
+      "sample": "Der Streifen in Originalgröße"
+    },
     "colours_link": {
       "label": "Farben und Hintergründe",
       "hint": "Jeder Space hat eine eigene Farbe und einen eigenen Hintergrund. Du findest sie beim jeweiligen Space unter Einstellungen → Spaces.",
@@ -667,13 +681,16 @@
       "web_panel": "Web-Panel öffnen oder schließen",
       "site_panel": "Website-Einstellungen",
       "copy_link": "Link kopieren",
+      "bookmark_page": "Lesezeichen für die Seite hinzufügen",
       "capture": "Bildschirmfoto der Seite aufnehmen",
       "find": "Auf der Seite suchen",
       "find_next": "Nächster Treffer",
       "find_previous": "Vorheriger Treffer",
       "print": "Seite drucken",
+      "bookmarks": "Lesezeichen",
       "history": "Verlauf",
       "downloads": "Downloads",
+      "archive": "Archiv",
       "settings": "Einstellungen",
       "toggle_dev_tools": "Entwicklerwerkzeuge",
       "dev_console": "Konsole",

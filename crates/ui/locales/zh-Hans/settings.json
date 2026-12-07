@@ -34,7 +34,7 @@
     },
     "appearance": {
       "label": "外观",
-      "intro": "调整侧栏和 Magnetite 内置页面的外观。网站保留自己的设计。"
+      "intro": "设置侧栏和 Magnetite 内置页面的外观。网页保留各自的设计，仅使用所选配色模式。"
     },
     "shortcuts": {
       "label": "快捷键",
@@ -564,6 +564,13 @@
       "title": "窗口",
       "hint": "对所有空间生效。"
     },
+    "color_mode": {
+      "label": "配色模式",
+      "hint": "为 Magnetite 和支持明暗外观的网站选择浅色或深色。“跟随系统”使用电脑的外观设置。",
+      "system": "跟随系统",
+      "light": "浅色",
+      "dark": "深色"
+    },
     "layout": {
       "label": "布局",
       "hint": "设置后退、前进、地址和扩展按钮的位置：侧栏顶部或横跨窗口的顶栏。使用顶栏时还可将侧栏放在右侧。",
@@ -617,6 +624,13 @@
       "label": "侧栏悬停延迟",
       "hint": "设置指针在窗口边缘停留多久后展开隐藏的侧栏。适当延迟可避免移向相邻窗口或显示器时误触。"
     },
+    "hover_distance": {
+      "label": "侧栏悬停触发距离",
+      "hint": "设置指针距离窗口边缘多近时展开隐藏的侧栏。",
+      "hint_help": "自动距离为 8 点；网页延伸至窗口边缘时为 3 点，便于操作页面边缘。在 Linux 的 Wayland 环境下，网页无法感知此区域内的指针。显示页面边框时，窗口最外侧 4 点用于调整大小，因此触发区域至少为 5 点宽。",
+      "automatic": "自动",
+      "sample": "触发区域实际宽度"
+    },
     "colours_link": {
       "label": "颜色与背景",
       "hint": "每个空间都有独立的颜色和背景，可在“设置 → 空间”中更改。",
@@ -662,13 +676,16 @@
       "web_panel": "打开或关闭网页面板",
       "site_panel": "网站控制",
       "copy_link": "复制链接",
+      "bookmark_page": "将页面加入书签",
       "capture": "截取网页",
       "find": "在网页内查找",
       "find_next": "下一个匹配项",
       "find_previous": "上一个匹配项",
       "print": "打印网页",
+      "bookmarks": "书签",
       "history": "历史记录",
       "downloads": "下载",
+      "archive": "归档",
       "settings": "设置",
       "toggle_dev_tools": "开发者工具",
       "dev_console": "控制台",

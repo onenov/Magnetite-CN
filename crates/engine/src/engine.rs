@@ -207,6 +207,8 @@ pub(crate) struct Inner {
     /// Spell check and the languages websites are asked for
     /// (`languages.rs`), for the profiles made from now on.
     pub languages: crate::LanguagePrefs,
+    /// Light or dark as the user chose (`set_color_mode`).
+    pub color_mode: crate::ColorMode,
     /// The order of cameras and microphones (`device_order.rs`), for the
     /// profiles made from now on.
     pub device_order: crate::DeviceOrder,
@@ -301,6 +303,9 @@ pub(crate) struct Inner {
     /// How long the pointer rests in the hidden sidebar's hover zone before
     /// the floating sidebar slides out, in milliseconds (`set_hover_delay`).
     pub hover_delay_ms: u32,
+    /// The hover zone's width in points, 0 for the window's own
+    /// (`set_hover_distance`).
+    pub hover_distance: u32,
     /// In which window's hover zone the pointer rests and since when, while
     /// that window's floating sidebar waits for the hover delay
     /// (`pointer_at_edge`).
@@ -386,6 +391,7 @@ impl Engine {
                 downloads: crate::DownloadPrefs::default(),
                 default_zoom: 100,
                 languages: crate::LanguagePrefs::default(),
+                color_mode: crate::ColorMode::default(),
                 device_order: crate::DeviceOrder::default(),
                 block_third_party_cookies: true,
                 muted: HashSet::new(),
@@ -423,6 +429,7 @@ impl Engine {
                 sidebar_width: config.sidebar_width,
                 sidebar_side: crate::SidebarSide::default(),
                 hover_delay_ms: 0,
+                hover_distance: 0,
                 edge_arrived: None,
                 extensions: crate::extensions::ExtensionCache::default(),
                 system_sites: Vec::new(),
@@ -987,6 +994,9 @@ pub(crate) fn prepare_context(ctx: &RequestContext) -> bool {
         crate::trace("cannot set the third-party cookie preference");
     }
     crate::cookies::watch(ctx);
+    // Light or dark as the user's settings have it. Also the system's: a
+    // profile may still hold an earlier choice.
+    crate::color_mode::apply(ctx, Engine::global().lock().color_mode);
     set
 }
 

@@ -184,11 +184,12 @@ export function SettingsPage() {
     document.title = t("common.settings");
     void reload();
   }, [reload]);
-  // The app does not tell this page what changes elsewhere (the sidebar's
-  // edge its width, a closed tab the archive, the Web Store the extensions),
-  // and a change here is saved on top of this page's copy: ask again
-  // whenever the page comes back. The one change the app does tell about is
-  // a setting changed on one of Chromium's own pages (`SETTINGS_CHANGED`).
+  // The app does not tell this page what changes elsewhere (a closed tab
+  // the archive, the Web Store the extensions), and a change here is saved
+  // on top of this page's copy: ask again whenever the page comes back.
+  // The changes the app does tell about (`SETTINGS_CHANGED`): a setting
+  // changed on one of Chromium's own pages, and the sidebar's width once
+  // its edge is let go, which shows beside this page.
   useEffect(() => {
     const back = () => {
       if (document.visibilityState === "visible") void reload();
@@ -1004,7 +1005,7 @@ function DataFolder({ path }: { path: string }) {
   }, [said]);
   return (
     <div className="flex items-center gap-2">
-      <code className="set-path min-w-0 flex-1 rounded-lg bg-white/5 px-3 py-2 text-[12px] text-[var(--secondary)]">{path}</code>
+      <code className="set-path min-w-0 flex-1 rounded-lg bg-ink/5 px-3 py-2 text-[12px] text-[var(--secondary)]">{path}</code>
       <button className="btn flex-none" onClick={() => void copy()}>
         <span aria-live="polite">{said ?? t("common.copy")}</span>
       </button>

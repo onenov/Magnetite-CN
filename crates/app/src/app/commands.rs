@@ -712,6 +712,12 @@ pub(super) enum UiCommand {
     },
     /// Settings page (own tab) asks for everything it shows.
     GetSettings,
+    /// Magnetite's pages are dark (`prefers-color-scheme`), from the main
+    /// UI page when it loads and whenever that changes: the system's mode
+    /// while the colour mode follows it (`AppState::dark`).
+    PagesDark {
+        dark: bool,
+    },
     /// The cameras and microphones connected now (`MediaDevices`), from
     /// the main UI page.
     MediaDevices {
@@ -1117,6 +1123,17 @@ pub(super) enum UiCommand {
     /// edge's page under Wayland, `Engine::pointer_at_edge`).
     SidebarEdge {
         inside: bool,
+    },
+    /// Settings' slider for the hover distance stands at `points` (0:
+    /// Auto). The answer has the width the current window's hover zone
+    /// takes for it (`width`, in points) and whether the docked sidebar is
+    /// on screen (`shown`). With `show` the docked sidebar shows a strip
+    /// that wide along the window's edge for a moment, where the pointer
+    /// would bring it out were it hidden.
+    HoverDistance {
+        points: u32,
+        #[serde(default)]
+        show: bool,
     },
     /// The welcome page is done. The browsers chosen there (`import`, keys
     /// of `ImportSources`) are read again now, so what comes in is as new
@@ -2554,6 +2571,14 @@ impl MagnetiteApp {
                     })
                 }));
             }
+            UiCommand::PagesDark { dark } => {
+                let changed =
+                    self.with_state(|s| std::mem::replace(&mut s.pages_dark, dark) != dark);
+                if changed {
+                    self.save_soon();
+                    self.push_state(engine);
+                }
+            }
             UiCommand::MediaDevices {
                 cameras,
                 microphones,
@@ -2658,9 +2683,11 @@ impl MagnetiteApp {
                     Ok::<_, String>((settings, code_changed))
                 })?;
                 Self::apply_layout(engine, &settings.appearance);
+                engine.set_color_mode(settings.appearance.color_mode);
                 engine.set_page_frame(settings.appearance.page_frame);
                 engine.set_notifications_corner(settings.appearance.notifications_corner);
                 engine.set_hover_delay(settings.appearance.hover_delay);
+                engine.set_hover_distance(settings.appearance.hover_distance);
                 engine
                     .set_chrome_toolbar(settings.chrome_toolbar || engine.config().chrome_toolbar);
                 Self::apply_devtools_dock(engine, settings.devtools_dock);
@@ -2829,6 +2856,13 @@ impl MagnetiteApp {
                 engine.sidebar_pressed();
             }
             UiCommand::SidebarEdge { inside } => engine.pointer_at_edge(inside),
+            UiCommand::HoverDistance { points, show } => {
+                let (width, shown) = (engine.hover_zone_width(points), engine.sidebar_visible());
+                if show && shown {
+                    Self::ui_call(engine, "hoverDistance", &json!({ "points": width }));
+                }
+                return Ok(json!({ "width": width, "shown": shown }));
+            }
             UiCommand::FloatSidebar { show, touch } => {
                 let had_focus = engine.float_sidebar_shown() && !show;
                 if show && touch {
@@ -2931,7 +2965,7 @@ impl MagnetiteApp {
                 let user = url_policy::Source::User;
                 self.open_url_from(engine, &url, false, user, Some(&context));
             }
-            UiCommand::ShowArchive => Self::ui_call(engine, "openArchive", &json!({})),
+            UiCommand::ShowArchive => self.handle_shortcut(engine, Shortcut::Archive),
             UiCommand::Downloads => return Ok(self.with_state(|s| s.downloads.for_ui())),
             UiCommand::OpenDownload { id, reveal } => {
                 let file = self.with_state(|s| s.downloads.file(&id).map(Path::to_path_buf));
@@ -3046,33 +3080,10 @@ impl MagnetiteApp {
                 self.show_downloads(engine);
             }
             UiCommand::ShowDownloads => self.handle_shortcut(engine, Shortcut::Downloads),
-            UiCommand::ShowBookmarks => Self::ui_call(engine, "openBookmarks", &json!({})),
+            UiCommand::ShowBookmarks => self.handle_shortcut(engine, Shortcut::Bookmarks),
             UiCommand::AddBookmark { id } => {
-                let saved = self.with_state(|s| {
-                    let tab = id.or_else(|| s.active_tab_id().map(str::to_owned))?;
-                    // The private space's bookmarks would go with it.
-                    if s.in_private_space(&tab) {
-                        return None;
-                    }
-                    // A pinned folder: a bookmark folder with what it holds.
-                    // The folder stays pinned.
-                    if s.folder_mut(&tab).is_some() {
-                        let copied = s.pinned_item_to_bookmarks(&tab)?;
-                        let space = s.space(&copied.space)?.title.clone();
-                        return (copied.added > 0).then_some(space);
-                    }
-                    let bookmark = s.add_bookmark(&tab)?;
-                    s.bookmark(&bookmark).map(|(space, _)| space.title.clone())
-                });
-                let text = match &saved {
-                    Some(space) => t!("app.notices.bookmark_saved", space = space),
-                    None => t!("app.notices.bookmark_not_saved").to_string(),
-                };
-                if saved.is_some() {
-                    self.push_state(engine);
-                }
-                self.notice(engine, &text);
-                return Ok(json!({ "saved": saved.is_some() }));
+                let saved = self.add_bookmark(engine, id);
+                return Ok(json!({ "saved": saved }));
             }
             UiCommand::MoveToBookmarks { id } => {
                 let moved = self.with_state(|s| {
@@ -3182,6 +3193,8 @@ impl MagnetiteApp {
                 if done {
                     self.with_state(|s| s.settings.appearance.sidebar_width = width);
                     self.push_state(engine);
+                    // An open Settings page shows the width.
+                    self.tell_settings_pages(engine);
                 }
             }
             // Kept through `EngineEvent::WebPanelResized`.
