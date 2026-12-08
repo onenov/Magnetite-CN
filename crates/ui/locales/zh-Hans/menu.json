@@ -73,7 +73,8 @@
     "next_tab": "下一个标签页",
     "previous_tab": "上一个标签页",
     "toggle_pin": "固定或取消固定标签页",
-    "site_controls": "网站控制…"
+    "site_controls": "网站控制…",
+    "toggle_tree": "以树状结构打开链接"
   },
   "spaces": {
     "title": "空间",

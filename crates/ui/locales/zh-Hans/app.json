@@ -23,7 +23,8 @@
     "open_link": "在隔离标签页中打开链接"
   },
   "page_menu": {
-    "search_for": "用 {engine} 搜索“{text}”"
+    "search_for": "用 {engine} 搜索“{text}”",
+    "copy_link_text": "复制链接文字"
   },
   "panel": {
     "close": "关闭面板"
@@ -262,5 +263,16 @@
     "no_identifier": "更新包中的应用没有标识符。",
     "no_software_centre": "未找到软件中心。",
     "open_failed": "无法打开 {name}：{error}"
+  },
+  "json_viewer": {
+    "json": "JSON",
+    "raw": "原文",
+    "filter": "筛选",
+    "expand_all": "全部展开",
+    "collapse_all": "全部折叠",
+    "pretty": "格式化",
+    "no_match": "没有匹配项",
+    "more": "显示更多",
+    "console": "在控制台中，$json.data 是此页的 JSON 数据，$json.text 是原始文本。"
   }
 }

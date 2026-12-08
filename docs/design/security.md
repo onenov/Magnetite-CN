@@ -46,7 +46,13 @@ name.
 | Web pages (new-tab links, links that leave a pinned tab's site) | web, `about:blank`, `blob:` |
 | Windows Chromium opens itself (extensions) | web, `about:blank`, `chrome://`, `chrome-extension://` |
 | Other apps (default browser) | web, `about:blank`, `file://` |
+| Files dropped on a page (one tab each), a local page's links to local files | web, `about:blank`, `file://` |
 | Sync, imports, smart-folder results | web, `about:blank` |
+
+A page can hand over a `file://` address only if its process may load it,
+and a web page's process may load a local file only once the user dropped
+it there: Chromium turns any other into `about:blank#blocked` before
+Magnetite sees it (`on_open_urlfrom_tab`).
 
 A page's popup window (`window.open` with window features) is not routed
 through this policy: Chromium opens it as its own window in the page's
@@ -194,6 +200,11 @@ from a context Magnetite did not make is not opened.
 - Site boundaries (domain lock, clearing site data) use the Public Suffix
   List, so tenants of shared hosts such as `github.io` stay apart.
 - Every profile id has its own data folder (`profile_dir_name`).
+- The JSON viewer (`json_viewer.js`) puts a document's keys and values into
+  the page as text, never as markup, and links only `http` and `https`
+  addresses. It runs in the page's own world with the page's rights, uses
+  nothing of Magnetite's, and only on web pages and local files
+  (`json_viewer::may_view`).
 
 ## Pages in the system's engine
 

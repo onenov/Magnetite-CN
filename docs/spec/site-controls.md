@@ -26,6 +26,9 @@ outline the row. The chip's tooltip lists every state.
   parameters. A right-click also offers "Copy original link" (the exact URL)
   and "Copy as Markdown" (`[title](url)`, cleaned URL); the command bar has
   all three. Pressed in a page, also a peek, the key copies that page's link.
+- A link's own menu on a page has "Copy Link Text" below "Copy Link
+  Address": it copies the link's text as the page shows it. An image's link
+  has no such item.
 - Tracking parameters are a fixed list in `crates/core/src/links.rs`
   (`fbclid`, `gclid`, `msclkid`, Matomo's `pk_campaign` and the like, …
   and every name starting with `utm_` or `mtm_`). It ships with the app and is never fetched. Order,
@@ -180,6 +183,42 @@ Magnetite's are not.
 
 `Cmd+W` in DevTools that have a window of their own, or in a window an
 extension opened itself, closes that window and no tab.
+
+## JSON
+
+A JSON document (an address that answers with `application/json`,
+`text/json` or a `…+json` type, or a local `.json` file) shows in a viewer
+instead of as plain text, in tabs, peeks and mini windows. A bar at the top
+switches between two views:
+
+- **JSON:** the data as a tree. Objects and arrays fold with the arrow
+  before them, a click on their row, or `Tab` to the arrow and `Space`;
+  `{3}` and `[3]` say how many entries they hold. Keys, strings, numbers and
+  `true`, `false` and `null` each have their own colour, and a string that
+  is a web address is a link. Numbers show as written, so an id too large
+  for JavaScript keeps its digits. A document of 3,000 entries or more
+  opens folded. "Expand all" and "Collapse all" open or fold everything.
+  Each level shows 500 entries at a time, the top one too; "Show more"
+  after them adds the next 500.
+
+  The filter beside them shows only the entries whose key or value contains
+  the text, in any case (a string by its text, without quotes or escapes),
+  with the matching part marked, and the objects and arrays around them;
+  "Nothing matches" when none do.
+- **Raw:** the document's text. "Pretty print" indents it, numbers still as
+  written.
+
+"Copy" copies the indented JSON, or in Raw what Raw shows. The tree, "Pretty
+print" and "Copy" have the data as JavaScript reads it: keys that are whole
+numbers come first in an object, and of a key given twice only the last value
+is left; Raw without "Pretty print" is the text itself. In the DevTools
+console `$json.data` is the data and `$json.text` its text; the console says
+so when the viewer opens.
+
+JSON that does not parse, a page's source (`view-source:`), and Magnetite's,
+Chromium's and extensions' own pages stay as Chromium shows them. The viewer
+is part of the page, as custom JavaScript is (above): it runs once the page
+has loaded, and reads and sends nothing.
 
 ## Capture
 
@@ -393,6 +432,8 @@ has stored something.
 - Capture: a way to cancel a full-page capture while it runs.
 - Find in page: the options in a mini window, and Magnetite's own search
   in frames, text fields and PDFs.
+- JSON viewer: the response's headers, and moving through the tree with the
+  arrow keys.
 
 Code: `crates/ui/web/src` (`AddressRow.tsx`, `SitePanel.tsx`,
 `Capture*.tsx`), `crates/core/src/links.rs`, `crates/app/src` (`app/site.rs`,
@@ -402,4 +443,5 @@ Code: `crates/ui/web/src` (`AddressRow.tsx`, `SitePanel.tsx`,
 `crates/ui/web/src/DeviceBar.tsx`. Find in page: `crates/engine/src/find.rs`,
 `crates/engine/src/find_page.js`, `crates/ui/web/src/FindBar.tsx`. The order of cameras and microphones:
 `crates/engine/src/device_order.rs`, `crates/ui/web/src/mediaDevices.ts`,
-`crates/ui/web/src/settings/DeviceOrder.tsx`.
+`crates/ui/web/src/settings/DeviceOrder.tsx`. JSON viewer:
+`crates/engine/src/json_viewer.rs`, `crates/engine/src/json_viewer.js`.

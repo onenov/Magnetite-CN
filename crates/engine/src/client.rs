@@ -38,6 +38,12 @@ fn page_asks_for_app(kind: Kind, frame: Option<&Frame>, url: Option<&CefString>)
     asks
 }
 
+/// Whether `url` is a `file:` address.
+fn is_local_file(url: &str) -> bool {
+    url.get(..5)
+        .is_some_and(|scheme| scheme.eq_ignore_ascii_case("file:"))
+}
+
 /// Our own UI asks with the app's trust; everything else is a page.
 fn url_source(kind: Kind) -> UrlSource {
     if matches!(kind, Kind::Sidebar | Kind::TopBar | Kind::Overlay) {
@@ -543,11 +549,14 @@ wrap_load_handler! {
                     engine.in_window(win, || engine.update_page_shadows());
                 }
             }
-            // The user's own CSS and JavaScript for the site.
+            // The user's own CSS and JavaScript for the site; a JSON
+            // document in the viewer.
             if self.kind == Kind::Content && frame.is_main() != 0 {
                 let engine = Engine::global();
                 engine.put_site_style(frame);
                 engine.run_site_script(frame);
+                let url = CefString::from(&frame.url()).to_string();
+                engine.show_json_viewer(frame, &shown_address(Some(&*browser), url));
             }
         }
         fn on_load_start(&self, browser: Option<&mut Browser>, frame: Option<&mut Frame>, _transition_type: TransitionType) {
@@ -765,6 +774,17 @@ wrap_request_handler! {
             if target_disposition == WindowOpenDisposition::OFF_THE_RECORD {
                 return 1;
             }
+            let url = target_url.map(CefString::to_string).unwrap_or_default();
+            // A file dropped on a page: Chromium asks for a new tab for it,
+            // one per file. A page hands over only addresses its process may
+            // load (Chromium turns any other into `about:blank#blocked`
+            // first), and a web page's process may load a local file only
+            // once the user dropped it there. A local page may load other
+            // local files, as in Chrome.
+            let source = match url_source(self.kind) {
+                UrlSource::Page if is_local_file(&url) => UrlSource::Drop,
+                source => source,
+            };
             // A new window asked for here is a Shift+click on a link (on
             // macOS that is a popup request instead): it asks for a new
             // window as a page does and so gets a peek. "Open Link in New
@@ -772,8 +792,8 @@ wrap_request_handler! {
             // command opens its mini window itself (`on_context_menu_command`).
             Engine::global().request_open(
                 browser.as_deref(),
-                target_url.map(CefString::to_string).unwrap_or_default(),
-                url_source(self.kind),
+                url,
+                source,
                 target_disposition == WindowOpenDisposition::NEW_BACKGROUND_TAB,
                 target_disposition == WindowOpenDisposition::NEW_WINDOW,
                 false,
@@ -1093,6 +1113,35 @@ fn add_open_link_isolated(m: &MenuModel) {
     );
 }
 
+/// Put "Copy Link Text" below "Copy Link Address" ("Copy Email Address" for a
+/// `mailto:` link, the same command) in the menu `m` of a page, made with
+/// `params`. Chromium has the command (it copies the link's text as the page
+/// shows it) but lists it only in menus opened by touch. An image's link goes
+/// without, as there. A link without text gets it too: CEF does not pass the
+/// text, so it cannot be told apart here, and the item copies an empty text.
+fn add_copy_link_text(m: &MenuModel, params: Option<&ContextMenuParams>) {
+    let (Some(address), Some(text)) = (
+        keys::command_id_for("IDC_CONTENT_CONTEXT_COPYLINKLOCATION"),
+        keys::command_id_for("IDC_CONTENT_CONTEXT_COPYLINKTEXT"),
+    ) else {
+        return;
+    };
+    let Ok(at) = usize::try_from(m.index_of(address)) else {
+        return;
+    };
+    let image = params.is_some_and(|p| p.media_type() == ContextMenuMediaType::IMAGE);
+    if image || m.index_of(text) >= 0 {
+        return;
+    }
+    m.insert_item_at(
+        at + 1,
+        text,
+        Some(&CefString::from(magnetite_ui::t!(
+            "app.page_menu.copy_link_text"
+        ))),
+    );
+}
+
 /// The `view-source:` address "View Page Source" or "View Frame Source"
 /// (`command_id`) in a page's menu made with `params` stands for. The page
 /// item carries the id of Chromium's own View Source command.
@@ -1140,7 +1189,8 @@ wrap_context_menu_handler! {
         /// items (`keep_text_editing`). Pages lose "Open Link in Incognito
         /// Window", which opens nothing here (`on_open_urlfrom_tab`), and gain
         /// "Open Link in Peek" and "Open Link in Isolated Tab". Their search item, and that of a page's popup
-        /// window, names the search engine of Settings.
+        /// window, names the search engine of Settings. Pages and popup
+        /// windows both get "Copy Link Text" for a link.
         fn on_before_context_menu(
             &self,
             browser: Option<&mut Browser>,
@@ -1170,6 +1220,7 @@ wrap_context_menu_handler! {
             }
             if matches!(self.kind, Kind::Content | Kind::Stray) {
                 name_search_engine(m, params.as_deref());
+                add_copy_link_text(m, params.as_deref());
             }
         }
         /// "Inspect" in a page's menu opens `DevTools` through us, at the

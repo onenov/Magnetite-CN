@@ -39,5 +39,6 @@
   "show": "显示",
   "skip": "跳过",
   "untitled": "无标题",
-  "yes": "是"
+  "yes": "是",
+  "copy_failed": "复制失败"
 }
