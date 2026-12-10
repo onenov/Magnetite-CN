@@ -20,7 +20,9 @@
     "options": "空间选项",
     "hide_private": "隐藏无痕空间",
     "close_private": "关闭无痕空间",
-    "profile": "此空间使用的个人资料：{name}"
+    "profile": "此空间使用的个人资料：{name}",
+    "previous": "上一个空间：{name}",
+    "next": "下一个空间：{name}"
   },
   "space_menu": {
     "settings": "空间设置…",
@@ -137,7 +139,6 @@
     "kept_active_label": "已设为保持活跃",
     "share_instead": "改为共享此标签页",
     "archive": "归档",
-    "unload": "卸载网页并保留标签页",
     "isolated_forgotten": "隔离标签页：Cookie 和存储独立于其他标签页，关闭后会清除",
     "isolated_kept": "隔离标签页：Cookie 和存储独立于其他标签页，关闭后仍会保留",
     "tree": "链接将在此标签页下方以树状结构打开",

@@ -19,6 +19,7 @@
     "empty": "尚未连接账号。",
     "disconnect": "断开连接",
     "disconnect_confirm": "再次点按以断开连接",
-    "connect": "连接账号"
+    "connect": "连接账号",
+    "service": "服务"
   }
 }
