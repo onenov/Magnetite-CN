@@ -60,7 +60,12 @@ cef="$(cef_dir "$bin")"
 # LICENSE, our third-party notices, Chromium/CEF's credits and the Rust
 # standard library's notice go into every package: the licences of what we
 # ship require it (docs/legal/license-compatibility.md).
-rust_notice="$(rustc --print sysroot)/share/doc/rust/COPYRIGHT-library.html"
+rust_docs="$(rustc --print sysroot)/share/doc"
+rust_notice="$rust_docs/rust/COPYRIGHT-library.html"
+# Homebrew installs the same standard-library notice under rustc.
+if [[ ! -f $rust_notice && -f $rust_docs/rustc/COPYRIGHT-library.html ]]; then
+  rust_notice="$rust_docs/rustc/COPYRIGHT-library.html"
+fi
 [[ -f $rust_notice ]] || die "no $rust_notice: packages must carry the Rust standard library's notice"
 copy_licences() {
   cp "$ROOT/LICENSE" "$ROOT/THIRD_PARTY_NOTICES.md" "$cef/CREDITS.html" "$1/"

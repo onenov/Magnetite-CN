@@ -17,14 +17,16 @@
     "open_as_tab": "作为标签页打开（Ctrl+O）",
     "open_as_tab_mac": "作为标签页打开（⌘O）",
     "split": "在分屏中打开",
-    "open_link": "预览链接"
+    "open_link": "预览链接",
+    "open_image": "预览图片"
   },
   "isolated": {
     "open_link": "在隔离标签页中打开链接"
   },
   "page_menu": {
     "search_for": "用 {engine} 搜索“{text}”",
-    "copy_link_text": "复制链接文字"
+    "copy_link_text": "复制链接文字",
+    "open_image_new_window": "在新窗口中打开图片"
   },
   "panel": {
     "close": "关闭面板"
@@ -58,7 +60,6 @@
     "taken": {
       "keep_peek": "将预览保留为标签页",
       "quit": "退出",
-      "quick_search": "在任何位置快速搜索",
       "app_switcher": "系统应用切换器",
       "system_search": "系统搜索",
       "close_window": "关闭窗口",

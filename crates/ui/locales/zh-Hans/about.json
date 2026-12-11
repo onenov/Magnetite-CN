@@ -22,7 +22,7 @@
   "updates": {
     "label": "更新",
     "idle": "尚未检查。",
-    "unavailable": "此版本未配置发布密钥，无法自动更新。可前往 www.magnetitebrowser.org 获取更新。",
+    "unavailable": "此构建版本未配置发布密钥，无法自动更新。可前往 <link:website>www.magnetitebrowser.org</link> 获取更新。",
     "system": "Magnetite 的更新由系统或软件包管理器管理。新版安装后，Magnetite 会提示你重新启动。",
     "checking": "正在检查…",
     "up_to_date": "Magnetite 已是最新版本。上次检查：{when}。",

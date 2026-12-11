@@ -143,7 +143,6 @@
     "isolated_kept": "隔离标签页：Cookie 和存储独立于其他标签页，关闭后仍会保留",
     "tree": "链接将在此标签页下方以树状结构打开",
     "collapse_branch": "折叠分支",
-    "expand_branch_one": "显示下方的 {count} 个标签页",
     "expand_branch_other": "显示下方的 {count} 个标签页"
   },
   "favorites": {
