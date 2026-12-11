@@ -1,0 +1,30 @@
+{
+  "space": {
+    "label": "要管理书签的空间",
+    "hint_help": "每个空间都有自己的书签。侧栏的书签视图会按空间名称列出。",
+    "pick_label": "显示哪个空间的书签"
+  },
+  "none": "暂无书签",
+  "count_other": "{count} 个书签",
+  "pinned": {
+    "label": "将固定标签页添加到书签",
+    "hint_other": "“{space}”有 {count} 个固定标签页。复制会保留固定标签页，移动则会将其关闭。",
+    "hint_help": "移动的标签页会变为书签，并保留在归档中。固定标签页的文件夹会变为书签文件夹，智能文件夹除外。已有的书签不会重复添加。",
+    "none": "“{space}”没有固定标签页。",
+    "move": "移动…",
+    "move_confirm": "再次点按以移动",
+    "added_other": "已添加 {count} 个书签",
+    "none_added": "所有固定标签页均已加入书签",
+    "closed_other": "已关闭 {count} 个固定标签页",
+    "copied": "{added}。",
+    "moved": "{added}；{closed}。"
+  },
+  "delete": {
+    "label": "删除书签",
+    "hint_other": "将删除“{space}”中的全部 {count} 个书签及其文件夹。此操作无法撤销。",
+    "none": "“{space}”没有书签。",
+    "confirm": "再次点按以删除",
+    "button": "删除…",
+    "done_other": "已删除 {count} 个书签。"
+  }
+}

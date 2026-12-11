@@ -1,0 +1,54 @@
+{
+  "version": "版本 {version}",
+  "links": {
+    "website": "官方网站",
+    "source": "源代码",
+    "release_notes": "发行说明",
+    "report": "报告问题",
+    "security": "安全政策"
+  },
+  "project": {
+    "label": "项目",
+    "unpublished": "源代码尚未公开。公开后会在这里提供链接。"
+  },
+  "licence": {
+    "label": "许可证",
+    "hint": "Magnetite 根据《欧盟公共许可证》1.2 版（EUPL 1.2）提供，可自由使用、研究、分享和修改。分享修改后的版本时须沿用同一许可证。Magnetite 包含 Chromium 嵌入式框架等采用其他许可证的开源软件，这些许可证独立于 EUPL。本软件使用的 FFmpeg 代码采用 LGPLv2.1 许可证。要查看随 Magnetite 提供的全部开源软件、各自适用的许可证及单独获取其源代码的方法，请参阅“开源软件许可证”。要查看 Chromium 嵌入式框架所含的开源软件，请参阅“Chromium 许可证”。",
+    "eupl": "EUPL 1.2 许可证",
+    "open_source": "开源软件许可证",
+    "chromium": "Chromium 许可证"
+  },
+  "copyright": "© Magnetite 贡献者。",
+  "updates": {
+    "label": "更新",
+    "idle": "尚未检查。",
+    "unavailable": "此版本未配置发布密钥，无法自动更新。可前往 www.magnetitebrowser.org 获取更新。",
+    "system": "Magnetite 的更新由系统或软件包管理器管理。新版安装后，Magnetite 会提示你重新启动。",
+    "checking": "正在检查…",
+    "up_to_date": "Magnetite 已是最新版本。上次检查：{when}。",
+    "available": "Magnetite {version} 已可用。",
+    "system_update": "Magnetite {version} 已可用，将由系统或软件包管理器安装。",
+    "installing": "正在安装 {version}。完成后 Magnetite 将重新启动。",
+    "check_failed": "上次检查失败：{error}",
+    "install_failed": "未能安装更新：{error}",
+    "whats_new": "新增功能",
+    "restart": "重新启动以更新",
+    "download": "下载",
+    "how_to": "如何更新",
+    "check_now": "立即检查",
+    "auto": "自动检查更新",
+    "auto_hint": "启动时检查新版本，运行期间每五小时检查一次。",
+    "auto_hint_help": "Magnetite 会向项目的 GitHub 页面查询更新。除建立连接所需的信息外，不会发送可识别你身份的信息。每次更新都须通过项目发布密钥的签名验证后才能安装。"
+  },
+  "system_dialog": {
+    "title": "Magnetite {version} 已可用",
+    "centre": "{centre} 会将其与其他系统更新一并安装。",
+    "no_centre": "系统会将其与其他更新一并安装。",
+    "again": "如果尚未列出，请再检查一次。",
+    "open": "打开{centre}",
+    "or_terminal": "也可以在终端中执行：",
+    "terminal": "在终端中执行：",
+    "copy_failed": "无法复制命令。请选择命令并手动复制。",
+    "restart": "安装完成后，Magnetite 会提示你重新启动。"
+  }
+}

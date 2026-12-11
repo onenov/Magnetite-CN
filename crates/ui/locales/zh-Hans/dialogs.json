@@ -1,0 +1,121 @@
+{
+  "space": {
+    "title": "空间设置",
+    "intro": "更改会立即生效。",
+    "name": "名称",
+    "icon": {
+      "label": "图标",
+      "hint": "也可以使用自己的图片，如 PNG 或 SVG。图片会随空间同步，因此会缩小保存。"
+    },
+    "colour": "颜色",
+    "strength": {
+      "label": "强度",
+      "hint": "调整窗口着色的强度。"
+    },
+    "background": {
+      "label": "背景",
+      "hint": "将空间颜色应用于整个窗口，或在侧栏各项下方显示自己的背景图片。",
+      "picture": "图片"
+    },
+    "empty_window": {
+      "label": "空白窗口",
+      "hint": "此空间没有打开标签页时，在窗口中显示的背景图片。"
+    },
+    "all_settings": "全部设置…"
+  },
+  "smart_folder": {
+    "title": {
+      "smart": "智能文件夹",
+      "turn_into": "转换为智能文件夹",
+      "new": "新建智能文件夹"
+    },
+    "updated": "更新时间：{when}",
+    "intro": "从 {service} 自动获取内容并保持更新。",
+    "default_name": {
+      "github": "拉取请求",
+      "gitlab": "合并请求",
+      "jira": "议题",
+      "youtrack": "议题"
+    },
+    "name": "名称",
+    "source": "来源",
+    "server": {
+      "label": "服务器",
+      "github_hint": "github.com 或你的 GitHub Enterprise 地址。",
+      "gitlab_hint": "gitlab.com 或自托管 GitLab 的地址。"
+    },
+    "only": {
+      "label": "限定范围",
+      "hint": "可选的 GitHub 搜索条件，如 org:acme 或 -label:wip。"
+    },
+    "group": {
+      "label": "分组",
+      "hint": "可选：仅包括此群组及其子群组，如 acme/platform。"
+    },
+    "address": {
+      "label": "地址",
+      "jira_hint": "Jira Cloud（….atlassian.net）或你的 Jira Data Center。"
+    },
+    "query": {
+      "label": "查询",
+      "jira_hint": "可使用任意 JQL 语句，查询结果会显示在文件夹中。",
+      "youtrack_hint": "可使用任意 YouTrack 搜索条件，结果会显示在文件夹中。",
+      "assigned_to_me": "分配给我的",
+      "reported_by_me": "我报告的",
+      "watching": "我关注的",
+      "starred": "已加星标"
+    },
+    "show": {
+      "label": "显示",
+      "github": {
+        "pull_requests": "我的拉取请求和待我审查的请求",
+        "review_requests": "待我审查的请求",
+        "my_pull_requests": "我的拉取请求",
+        "assigned_issues": "分配给我的议题"
+      },
+      "gitlab": {
+        "pull_requests": "我的合并请求和待我审查的请求",
+        "review_requests": "待我审查的请求",
+        "my_pull_requests": "我的合并请求",
+        "assigned_issues": "分配给我的议题"
+      }
+    },
+    "account": {
+      "label": "账号",
+      "add_another": "再添加一个"
+    },
+    "preview": {
+      "label": "预览",
+      "no_account": "连接账号后即可预览此文件夹的内容。",
+      "empty": "目前没有匹配项。有匹配项时会自动显示在文件夹中。"
+    },
+    "refresh": {
+      "label": "刷新",
+      "minutes": "{minutes} 分钟",
+      "hour": "1 小时",
+      "up_to": "最多显示",
+      "items_other": "{count} 项"
+    },
+    "token_note": "Magnetite 直接从本机请求 {service}。令牌仅保存在此设备上，不会同步。",
+    "stop": {
+      "label": "停止更新",
+      "title": "保留文件夹和其中的标签页"
+    },
+    "create": "创建",
+    "token": {
+      "email": "Atlassian 账号邮箱",
+      "api_token": "API 令牌",
+      "paste": "粘贴 {service} 的访问令牌",
+      "checking": "正在检查…",
+      "connect": "连接",
+      "cloud_hint": "请输入 Atlassian 账号邮箱和 API 令牌。",
+      "create": "创建令牌",
+      "hint": {
+        "github": "只需授予读取拉取请求和议题的权限。",
+        "gitlab": "使用具有 read_api 权限的个人访问令牌。",
+        "jira": "使用个人访问令牌（个人资料 → 个人访问令牌）。",
+        "youtrack": "前往“个人资料 → 账号安全 → 新建令牌”，并选择 YouTrack 权限范围。"
+      }
+    }
+  }
+}

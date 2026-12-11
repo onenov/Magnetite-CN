@@ -4,7 +4,7 @@
 #   scripts/release/make-manifest.sh <version> <folder> > latest.json
 #
 # The app's updater reads this exact shape from
-# <repository>/releases/latest/download/latest.json:
+# https://io.orevx.com/update/Browser/Magnetite/current/latest.json:
 #   {"version": "...", "notes_url": "...",
 #    "assets": {"<os>-<arch>": {"url": "...", "sha256": "<hex>", "size": <bytes>}}}
 # Only the packages found in <folder> are listed: the zip (macOS; the disk
@@ -32,7 +32,7 @@ for path in "$dir"/*; do
   keys="$keys$key "
   entries="$entries${entries:+,}
     \"$key\": {
-      \"url\": \"$base/download/v$version/$file\",
+      \"url\": \"https://io.orevx.com/update/Browser/Magnetite/$version/$file\",
       \"sha256\": \"$(sha256_of "$path")\",
       \"size\": $(size_of "$path")
     }"

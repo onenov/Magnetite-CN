@@ -1,0 +1,10 @@
+{
+  "info_plist": {
+    "copyright": "© Magnetite 贡献者",
+    "camera": "经你允许的网站可以使用摄像头。",
+    "microphone": "经你允许的网站可以使用麦克风。",
+    "bluetooth": "经你允许的网站可以连接蓝牙设备。",
+    "passkeys": "经你同意后，网站可以使用你的通行密钥。",
+    "app_data": "导入时，Magnetite 会读取其他浏览器的标签页和书签。所有数据仅在本机处理。"
+  }
+}

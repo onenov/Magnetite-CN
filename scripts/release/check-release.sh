@@ -5,8 +5,7 @@
 #   scripts/release/check-release.sh <tag>     e.g. v0.2.0
 #
 # Fails when the tag is not v<workspace version>, or when Cargo.toml's
-# repository is not this GitHub repository (the app's updater reads its
-# releases from there).
+# repository is not the GitHub repository used for release notes and tags.
 set -euo pipefail
 source "$(dirname "${BASH_SOURCE[0]}")/../lib.sh"
 

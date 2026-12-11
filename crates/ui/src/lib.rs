@@ -71,6 +71,14 @@ pub fn resolve<S: AsRef<str>>(
                 if let Some(found) = known(prefix) {
                     return Some(found);
                 }
+                // Windows and POSIX often identify Simplified Chinese by region alone.
+                if ["zh-CN", "zh-SG", "zh-MY"]
+                    .iter()
+                    .any(|t| prefix.eq_ignore_ascii_case(t))
+                    || (prefix == tag && prefix.eq_ignore_ascii_case("zh"))
+                {
+                    return known("zh-Hans");
+                }
                 prefix = prefix.rsplit_once('-')?.0;
             }
         })
@@ -113,6 +121,17 @@ mod tests {
         assert_eq!(resolve(None, ["DE"]), "de");
         assert_eq!(resolve(None, ["fr", "ja-JP"]), "en");
         assert_eq!(resolve::<&str>(None, []), "en");
+    }
+
+    #[test]
+    fn simplified_chinese_matches_system_locales_without_overriding_other_scripts() {
+        assert_eq!(resolve(Some("zh-Hans"), ["en-US"]), "zh-Hans");
+        for locale in ["zh", "zh-Hans-CN", "zh_CN.UTF-8", "zh-SG", "zh-MY"] {
+            assert_eq!(resolve(None, [locale]), "zh-Hans");
+        }
+        for locale in ["zh-TW", "zh-HK", "zh-Hant-CN"] {
+            assert_eq!(resolve(None, [locale, "de"]), "de");
+        }
     }
 
     #[test]

@@ -1,0 +1,326 @@
+{
+  "window_title": "命令栏",
+  "input": {
+    "label": "命令栏",
+    "default": "搜索或输入网址",
+    "quick": "搜索或输入网址，在小窗中打开",
+    "isolated": "搜索或输入网址，在隔离标签页中打开",
+    "name_space": "为新空间命名",
+    "name_profile": "为新个人资料命名",
+    "split_left": "在此标签页左侧打开…",
+    "split_top": "在此标签页上方打开…",
+    "split_bottom": "在此标签页下方打开…",
+    "split_beside": "在此标签页旁边打开…"
+  },
+  "site_search": {
+    "search": "搜索 {site}",
+    "chip_title": "搜索 {site}；按退格键返回",
+    "result": "在 {site} 搜索“{query}”",
+    "idle": "输入要在 {site} 搜索的内容",
+    "example": "输入 {keyword} 并按空格，即可搜索 {site}"
+  },
+  "results": {
+    "open_address": "打开 {address}",
+    "search_for": "搜索“{query}”",
+    "create_space": "创建空间“{name}”",
+    "create_space_unnamed": "创建空间",
+    "create_profile_favorite": "创建个人资料“{name}”并将其用于此收藏",
+    "create_profile_space": "创建个人资料“{name}”并将其用于此空间",
+    "name_profile": "为个人资料命名",
+    "archived": "已归档 · {address}"
+  },
+  "groups": {
+    "tabs": "标签页",
+    "commands": "命令",
+    "bookmarks": "书签",
+    "history": "历史记录",
+    "archive": "归档",
+    "local_servers": "本地服务器"
+  },
+  "local_servers_keywords": "localhost, 服务器, 端口",
+  "hints": {
+    "idle": "查找标签页、书签、访问过的网页和命令",
+    "idle_quick": "查找书签和访问过的网页",
+    "open_mini": "在小窗中打开",
+    "open_isolated": "在隔离标签页中打开",
+    "open_here": "在当前标签页中打开",
+    "open_split": "在分屏中打开",
+    "open_new_tab": "在新标签页中打开",
+    "create": "创建",
+    "run": "运行",
+    "add_to_split": "加入分屏",
+    "go_to_tab": "前往标签页",
+    "peek": "预览",
+    "new_tab": "新建标签页",
+    "all_results": "所有结果"
+  },
+  "commands": {
+    "new_space": {
+      "title": "新建空间",
+      "keywords": "空间"
+    },
+    "spaces": {
+      "title": "显示所有空间…",
+      "keywords": "空间, 切换, 前往, 列表"
+    },
+    "private_space": {
+      "title": "打开无痕空间",
+      "keywords": "无痕, 隐身, 匿名, 空间"
+    },
+    "isolated_tab": {
+      "title": "新建隔离标签页",
+      "keywords": "隔离, 容器, 独立, Cookie, 账号, 标签页"
+    },
+    "new_folder": {
+      "title": "新建文件夹",
+      "keywords": "文件夹"
+    },
+    "archive_today": {
+      "title": "归档所有“今天”标签页",
+      "keywords": "清除, 归档"
+    },
+    "reopen": {
+      "title": "重新打开上次归档的标签页",
+      "keywords": "恢复, 已关闭"
+    },
+    "downloads": {
+      "title": "打开下载",
+      "keywords": "下载, 文件"
+    },
+    "bookmarks": {
+      "title": "打开书签",
+      "keywords": "书签, 已保存"
+    },
+    "bookmark_page": {
+      "title": "将此页加入书签",
+      "keywords": "书签, 保存, 保留"
+    },
+    "toggle_sidebar": {
+      "title": "显示或隐藏侧栏",
+      "keywords": "隐藏, 显示"
+    },
+    "web_panel": {
+      "title": "打开或关闭网页面板",
+      "keywords": "面板, 侧边, 网页"
+    },
+    "toggle_top_bar": {
+      "title": "显示或隐藏顶栏",
+      "keywords": "顶部, 地址栏, 布局, 工具栏"
+    },
+    "import": {
+      "title": "从其他浏览器导入…",
+      "keywords": "导入, Chrome, Firefox, Zen, Arc, Brave, Edge"
+    },
+    "welcome": {
+      "title": "再次显示欢迎页面",
+      "keywords": "欢迎, 设置, 向导, 首次, 启动, 入门"
+    },
+    "copy_link": {
+      "title": "复制去除跟踪参数的链接",
+      "keywords": "复制, 链接, 网址, 清理"
+    },
+    "copy_original": {
+      "title": "复制原始链接",
+      "keywords": "复制, 链接, 网址, 原始"
+    },
+    "copy_markdown": {
+      "title": "复制为 Markdown 链接",
+      "keywords": "复制, Markdown, MD"
+    },
+    "zoom_reset": {
+      "title": "重置缩放",
+      "keywords": "缩放, 100"
+    },
+    "split_right": {
+      "title": "添加右侧分屏…",
+      "keywords": "分屏, 右侧, 并排"
+    },
+    "split_left": {
+      "title": "添加左侧分屏…",
+      "keywords": "分屏, 左侧, 并排"
+    },
+    "split_top": {
+      "title": "添加上方分屏…",
+      "keywords": "分屏, 顶部, 上方"
+    },
+    "split_bottom": {
+      "title": "添加下方分屏…",
+      "keywords": "分屏, 底部, 下方"
+    },
+    "split_even": {
+      "title": "均分窗格大小",
+      "keywords": "分屏, 等宽, 均分, 重置"
+    },
+    "split_grid": {
+      "title": "以网格排列分屏",
+      "keywords": "分屏, 网格, 平铺, 2×2, 四宫格"
+    },
+    "separate": {
+      "title": "将分屏拆为独立标签页",
+      "keywords": "分屏, 分离, 取消分屏"
+    },
+    "devtools": {
+      "title": "显示或隐藏开发者工具",
+      "keywords": "开发者工具, 开发, 控制台, 检查, F12"
+    },
+    "dev_console": {
+      "title": "打开控制台",
+      "keywords": "控制台, 开发者工具, 错误, 日志"
+    },
+    "dev_picker": {
+      "title": "选择元素",
+      "keywords": "检查, 元素, 选择器, 开发者工具"
+    },
+    "dev_network": {
+      "title": "打开网络面板",
+      "keywords": "网络, 请求, 开发者工具, XHR, fetch"
+    },
+    "dev_application": {
+      "title": "打开存储和服务工作线程面板",
+      "keywords": "应用, 存储, Cookie, 服务工作线程, 开发者工具"
+    },
+    "dev_reset": {
+      "title": "重置网页（绕过缓存重新加载）",
+      "keywords": "重置, 强制刷新, 重新加载, 缓存, 清除, 存储"
+    },
+    "emu_dark": {
+      "title": "模拟网页深色模式",
+      "keywords": "深色, 模拟, 颜色, 配色, 主题"
+    },
+    "emu_light": {
+      "title": "模拟网页浅色模式",
+      "keywords": "浅色, 模拟, 颜色, 配色, 主题"
+    },
+    "emu_motion": {
+      "title": "模拟网页减弱动态效果",
+      "keywords": "减弱, 动态效果, 动画, 模拟"
+    },
+    "emu_print": {
+      "title": "模拟网页打印效果",
+      "keywords": "打印, 媒体, 模拟, 样式"
+    },
+    "emu_offline": {
+      "title": "模拟网页离线",
+      "keywords": "离线, 网络, 模拟"
+    },
+    "emu_slow": {
+      "title": "模拟低速网络",
+      "keywords": "慢速, 网络, 限速, 3G, 4G, 模拟"
+    },
+    "emu_cpu": {
+      "title": "模拟低速处理器",
+      "keywords": "CPU, 慢速, 限速, 处理器, 模拟"
+    },
+    "emu_cache": {
+      "title": "禁用网页缓存",
+      "keywords": "缓存, 禁用, 模拟"
+    },
+    "dev_responsive": {
+      "title": "响应式分屏（并排显示此页的手机版）",
+      "keywords": "响应式, 手机, 移动, 分屏, 并排, 视口, 断点"
+    },
+    "dev_capture_set": {
+      "title": "截取多尺寸对照图（浅色和深色各三种尺寸）",
+      "keywords": "截图, 对照图, 浅色, 深色, 尺寸, 宽度, 响应式"
+    },
+    "dev_record": {
+      "title": "将网页录制为视频或结束录制",
+      "keywords": "录制, 录屏, 视频, GIF, 停止"
+    },
+    "emu_zone_off": {
+      "title": "使用本机时区显示网页",
+      "keywords": "时间, 时区, 模拟, 系统, 本地"
+    },
+    "emu_off": {
+      "title": "按实际环境显示网页",
+      "keywords": "模拟, 重置, 在线, 系统, 默认"
+    },
+    "capture": {
+      "title": "网页截图…",
+      "keywords": "截取, 截图, 快照"
+    },
+    "capture_copy": {
+      "title": "复制上次截图",
+      "keywords": "截取, 截图, 复制"
+    },
+    "find": {
+      "title": "在网页内查找…",
+      "keywords": "查找, 搜索, 文字"
+    },
+    "print": {
+      "title": "打印网页",
+      "keywords": "打印, PDF"
+    },
+    "history": {
+      "title": "打开历史记录",
+      "keywords": "历史记录, 已访问"
+    },
+    "open_archive": {
+      "title": "打开归档",
+      "keywords": "归档"
+    },
+    "open_settings": {
+      "title": "打开设置",
+      "keywords": "设置, 偏好设置"
+    }
+  },
+  "time_zone": {
+    "title": "以{place}的当地时间显示网页",
+    "keywords": "时间, 时区, 模拟"
+  },
+  "tab_commands": {
+    "switch_space": {
+      "title": "切换到“{space}”",
+      "keywords": "空间, 切换, 前往"
+    },
+    "close_private_space": {
+      "title": "关闭无痕空间",
+      "keywords": "无痕, 隐身, 关闭, 空间"
+    },
+    "hide_private_space": {
+      "title": "隐藏无痕空间",
+      "keywords": "无痕, 隐身, 隐藏, 空间"
+    },
+    "split_as": {
+      "title": "使用“{profile}”在旁边打开",
+      "keywords": "分屏, 并排, 用户, 个人资料, 登录, 账号"
+    },
+    "duplicate": {
+      "title": "创建标签页副本",
+      "keywords": "副本, 复制, 克隆"
+    },
+    "pin": {
+      "title": "固定标签页",
+      "keywords": "固定"
+    },
+    "unpin": {
+      "title": "取消固定标签页",
+      "keywords": "取消固定, 固定"
+    },
+    "reset": {
+      "title": "返回固定网页（{host}）",
+      "keywords": "重置, 首页, 固定"
+    },
+    "favorite": {
+      "title": "将标签页加入收藏",
+      "keywords": "收藏"
+    },
+    "unfavorite": {
+      "title": "从收藏中移除此标签页",
+      "keywords": "收藏, 取消收藏"
+    },
+    "keep_active": {
+      "title": "保持标签页活跃",
+      "stop": "不再保持标签页活跃",
+      "keywords": "保留, 活跃, 唤醒"
+    },
+    "move": {
+      "title": "将标签页移到“{space}”",
+      "keywords": "移动, 空间"
+    },
+    "close_others": {
+      "title": "关闭其他“今天”标签页",
+      "keywords": "关闭, 其他, 归档"
+    }
+  }
+}

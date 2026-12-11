@@ -1,0 +1,51 @@
+{
+  "devices": {
+    "cameras": {
+      "title": "摄像头",
+      "hint": "如果网站未指定摄像头，将使用列表中第一个已连接的摄像头。拖动可调整顺序。",
+      "none": "未连接摄像头。"
+    },
+    "microphones": {
+      "title": "麦克风",
+      "hint": "如果网站未指定麦克风，将使用列表中第一个已连接的麦克风。",
+      "hint_help": "“系统默认”表示系统选定的麦克风。排在其下方的麦克风仅在系统选中或网站明确要求时使用。",
+      "none": "未连接麦克风。"
+    },
+    "system_default": "系统默认",
+    "not_connected": "未连接",
+    "remove_title": "从列表中移除",
+    "sort": "调整“{name}”的顺序：当前位置为 {position}，共 {total} 项。按上下方向键移动。"
+  },
+  "kind": {
+    "camera": "摄像头",
+    "microphone": "麦克风",
+    "location": "位置",
+    "notifications": "通知",
+    "popups": "弹出式窗口和重定向",
+    "clipboard": "剪贴板"
+  },
+  "profile": {
+    "label": "个人资料",
+    "hint": "各个人资料分别保存权限设置。"
+  },
+  "unread": {
+    "label": "无法读取权限",
+    "hint": "下方信息可能不是最新状态。"
+  },
+  "unchanged": {
+    "label": "无法更改 {site} 的“{permission}”权限",
+    "hint": "未做任何更改。"
+  },
+  "empty": {
+    "label": "尚无网站设置专属权限",
+    "hint": "网站使用摄像头、麦克风、位置或通知前会先询问。你可以在这里更改或撤销之前的选择。"
+  },
+  "for_site": "{site} 的“{permission}”权限",
+  "allow": "允许",
+  "block": "阻止",
+  "reset": {
+    "popups": "恢复为所有网站默认的“阻止”",
+    "ask": "下次访问时重新询问",
+    "label": "重置 {site} 的“{permission}”权限"
+  }
+}

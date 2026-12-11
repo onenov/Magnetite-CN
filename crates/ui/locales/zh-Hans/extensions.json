@@ -1,0 +1,30 @@
+{
+  "profile": {
+    "label": "个人资料",
+    "hint": "每个个人资料分别管理自己的扩展及其数据。下方内容仅针对当前选择的个人资料。"
+  },
+  "list": {
+    "label": "你的扩展",
+    "label_of": "“{profile}”的扩展",
+    "hint": "打开开关即可将扩展显示在侧栏的标签页上方。也可以在 Chromium 的扩展页面中选择“固定”。",
+    "hint_of": "打开开关即可将扩展显示在“{profile}”各空间的侧栏中，位于标签页上方。也可以在 Chromium 的扩展页面中选择“固定”。",
+    "empty": "尚未安装扩展。",
+    "empty_of": "“{profile}”中尚未安装扩展。",
+    "in_sidebar": "在侧栏显示 {extension}"
+  },
+  "elsewhere": {
+    "label": "其他个人资料中的扩展",
+    "hint": "“{profile}”尚未安装此扩展。点按“添加”可打开其 Chrome 应用商店页面。",
+    "hint_help": "扩展需按个人资料分别安装。安装页面会在“{profile}”中打开，在那里确认即可。",
+    "in": "所在个人资料：{profiles}",
+    "add": "添加到“{profile}”",
+    "not_from_store": "来自商店以外的来源"
+  },
+  "manage": {
+    "label": "安装与管理",
+    "hint_of": "在 Chromium 的页面中可以安装、移除、停用扩展或管理网站访问权限。页面会在“{profile}”的标签页中打开。",
+    "hint_shared": "可在 Chromium 的扩展页面中移除、停用扩展或管理网站访问权限。你的所有空间使用主个人资料，因此共享这些扩展。",
+    "hint": "可在 Chromium 的扩展页面中移除、停用扩展或管理网站访问权限。",
+    "button": "管理扩展"
+  }
+}

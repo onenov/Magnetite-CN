@@ -97,7 +97,11 @@ pub fn run(config: EngineConfig, delegate: Arc<dyn EngineDelegate>) -> i32 {
         accept_language_list: accept_languages,
         // Chromium's own texts (dialogs, prompts) in the language of ours
         // (`magnetite_ui::set_language`). Linux: CEF goes by the system's.
-        locale: CefString::from(magnetite_ui::language()),
+        // Chromium ships its Simplified Chinese resources under the regional tag.
+        locale: CefString::from(match magnetite_ui::language() {
+            "zh-Hans" => "zh-CN",
+            language => language,
+        }),
         // Development builds only: Chrome DevTools Protocol on localhost, so
         // tests can drive pages without synthetic input. Any local program
         // could drive it, so release builds ignore the variable.

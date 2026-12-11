@@ -1,0 +1,25 @@
+{
+  "show": {
+    "pull_requests": "我的请求和待我审查的请求",
+    "review_requests": "待我审查的请求",
+    "my_pull_requests": "我的",
+    "assigned_issues": "分配给我的议题"
+  },
+  "folders": {
+    "label": "文件夹",
+    "hint": "右键点按侧栏中的任一文件夹，即可将其转换为智能文件夹。",
+    "empty": "尚无智能文件夹。",
+    "updated": "更新于 {when}",
+    "refresh": "立即刷新",
+    "new": "新建智能文件夹"
+  },
+  "accounts": {
+    "label": "账号",
+    "hint": "每个账号对应一台服务器上的一个访问令牌。断开连接会删除本机的令牌；如果不再使用，也请在服务器上撤销。",
+    "empty": "尚未连接账号。",
+    "disconnect": "断开连接",
+    "disconnect_confirm": "再次点按以断开连接",
+    "connect": "连接账号",
+    "service": "服务"
+  }
+}

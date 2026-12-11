@@ -1,0 +1,220 @@
+{
+  "title": "欢迎",
+  "steps": {
+    "welcome": "欢迎",
+    "sync": "你的设备",
+    "import": "你的标签页",
+    "privacy": "搜索与广告",
+    "look": "外观",
+    "habits": "标签页与链接",
+    "done": "准备就绪",
+    "position": "第 {step} 步，共 {total} 步"
+  },
+  "rail_note": "无需账号，不收集遥测数据。这里的所有选项也都可以在设置中找到。",
+  "count": {
+    "spaces_other": "{count} 个空间",
+    "tabs_other": "{count} 个标签页",
+    "bookmarks_other": "{count} 个书签"
+  },
+  "start": {
+    "title": "欢迎使用 Magnetite",
+    "intro": "围绕侧栏设计的浏览器：用空间区分不同事务，自动整理标签页，不收集你的个人信息。",
+    "again": "重新显示首次启动时的问题。只有做出新选择时，才会更改已有设置。",
+    "new": {
+      "title": "我是新用户",
+      "hint": "从其他浏览器导入标签页，并回答几个简短的问题。"
+    },
+    "join": {
+      "title": "我已经在使用 Magnetite",
+      "hint": "输入其他设备的同步码，即可同步已有的空间和标签页。"
+    }
+  },
+  "sketch": {
+    "favorites": "收藏",
+    "pinned": "已固定",
+    "today": "今天",
+    "spaces": "空间"
+  },
+  "sync": {
+    "syncing_title": "此设备已开启同步",
+    "join": {
+      "title": "加入其他设备的同步组",
+      "intro": "在已同步设备的“设置 → 同步”中查看 24 个单词并输入。此设备将采用其他设备的侧栏；传输全程加密，服务器无法读取内容。",
+      "syncing": "你的空间、固定标签页、收藏、标签页整理规则、链接打开位置和快捷键都会从同步组恢复，无需导入。"
+    },
+    "create": {
+      "title": "与其他设备同步",
+      "intro": "同步是可选的。开启后，各台电脑上的空间、固定标签页和收藏会保持一致。数据在离开本机前加密，无需账号。你也可以稍后在“设置 → 同步”中开启。",
+      "syncing": "在其他设备的“设置 → 同步”或欢迎页面中输入下方 24 个单词，即可同步本机的侧栏。"
+    }
+  },
+  "import": {
+    "title": "带上原来的标签页",
+    "intro": "选择浏览器可查看能导入的内容。Magnetite 只读取打开和固定的标签页、标签组和书签，不读取密码、Cookie 或历史记录，数据仅在本机处理。开始浏览时才会正式导入。",
+    "none_found": "在本机上没有找到其他浏览器。",
+    "browser": {
+      "reading": "正在读取…",
+      "failed": "无法读取",
+      "blocked": "被 macOS 阻止",
+      "empty": "没有可导入的内容",
+      "not_coming": "不导入",
+      "coming": "将导入",
+      "all_off": "已取消选择所有空间",
+      "unread": "查看可导入的内容",
+      "error": "{browser}：{error}"
+    },
+    "sidebar": {
+      "title": "侧栏初始布局",
+      "hint": "每一行都是一个空间，拥有自己的侧栏和标签页，可分别用于工作和个人事务。你可以在侧栏切换空间，也可以在此更改名称或图标，或取消选择不需要的空间。"
+    },
+    "from": {
+      "spaces": "来自 {browser}",
+      "spaces_favorites_other": "来自 {browser}，含 {count} 个收藏",
+      "plain": "来自 {browser}。该浏览器没有空间，内容将导入一个新空间，可自行命名。",
+      "plain_favorites_other": "来自 {browser}。该浏览器没有空间，内容将导入一个新空间，可自行命名。另有 {count} 个收藏将一并导入。"
+    },
+    "space": {
+      "choose_icon": "选择图标",
+      "icon_of": "空间“{name}”的图标",
+      "name_of": "空间“{name}”的名称",
+      "bring_along": "导入“{name}”",
+      "stays_behind": "不导入",
+      "contents": "{tabs}、{bookmarks}",
+      "same_name": "另一个待导入的空间已命名为“{name}”。此空间将单独保留并命名为“{final}”。"
+    },
+    "passwords": "不会读取<b>密码和扩展</b>。下次登录网站时，Magnetite 会询问是否保存密码。Chrome 扩展（包括密码管理器）可从 Chrome 应用商店安装，入口位于“设置 → 扩展”。",
+    "safari": "<b>从 Safari 迁移？</b>macOS 不允许其他应用读取 Safari 标签页。你可以在 Safari 中选择“文件 → 导出 → 书签…”，再到 Magnetite 的“设置 → 书签”中导入文件。"
+  },
+  "privacy": {
+    "title": "搜索与广告",
+    "intro": "以下两项设置决定哪些请求会离开本机。Magnetite 本身不会主动上报数据。",
+    "search": {
+      "label": "搜索引擎",
+      "hint": "命令栏中输入的内容不是网址时，会使用此搜索引擎。只有搜索时才会发送内容。更多选项见“设置 → 搜索”。"
+    },
+    "ads": {
+      "label": "广告与跟踪器",
+      "hint": "网站从已知地址加载广告和跟踪器。过滤列表记录这些地址，Magnetite 会在内容加载前拦截匹配请求。列表从发布者处下载，发布者和普通网站一样能看到你的 IP 地址，但不会收到浏览记录。",
+      "list_from": "来自 {host}。",
+      "recommended": {
+        "title": "使用推荐列表拦截",
+        "hint_other": "共 {count} 个列表，用于拦截广告、跟踪器和要求关闭广告拦截器的遮罩。"
+      },
+      "own": {
+        "title": "自行选择过滤列表",
+        "hint_other": "共 {count} 个列表，可分别开启。",
+        "none": "请至少选择一个列表，否则不会拦截任何内容。"
+      },
+      "off": {
+        "title": "不拦截",
+        "hint": "不会下载任何列表。你可以稍后在“设置 → 内容拦截”中开启。"
+      },
+      "fetched_first_site_other": "暂不下载，首次打开网站时才会获取列表。",
+      "fetched_on_continue_other": "暂不下载，继续下一步时才会获取列表。",
+      "lists_on": "已启用这些列表。",
+      "failed": "无法设置广告拦截：{error}"
+    }
+  },
+  "look": {
+    "title": "外观设置",
+    "intro": "这些外观设置适用于侧栏和 Magnetite 内置页面，网站保留自己的设计。当前页面会预览你的选择。之后可在“设置 → 外观”中为每个空间单独设置颜色和背景。",
+    "layout": {
+      "label": "后退、前进和地址栏",
+      "hint": "将按钮和地址栏放在侧栏顶部，可把整个窗口高度留给网页；也可像多数浏览器一样，将其放在横跨窗口的顶栏中。使用顶栏时，侧栏也可放在右侧。",
+      "sidebar": "在侧栏中",
+      "top_bar": "在顶栏中",
+      "top_bar_right": "顶栏，侧栏在右侧"
+    },
+    "text_size": {
+      "label": "文字大小",
+      "hint": "适用于侧栏、命令栏和此类内置页面。网页可单独缩放。",
+      "small": "小",
+      "normal": "正常",
+      "large": "大",
+      "largest": "最大"
+    },
+    "density": {
+      "label": "侧栏行间距",
+      "hint": "设置标签页各行的高度和间距。",
+      "compact": "紧凑",
+      "comfortable": "舒适",
+      "spacious": "宽松"
+    }
+  },
+  "habits": {
+    "title": "标签页与链接",
+    "intro": "Magnetite 会自动整理闲置页面：后台页面可卸载以释放内存，长时间不用的标签页会移出侧栏。下方是大多数用户沿用的默认设置。",
+    "unload": {
+      "title": "后台网页卸载前的等待时间",
+      "hint": "卸载后网页不再占用内存，标签页仍保留，打开时会重新加载。收藏保持加载状态。"
+    },
+    "archive": {
+      "title": "“今天”标签页自动归档前的闲置时间",
+      "hint": "平时打开的标签页会进入“今天”列表。闲置达到此时长后，标签页会从侧栏移入归档，仍可找回。固定标签页和收藏不受影响。"
+    },
+    "links": {
+      "title": "其他应用的链接打开位置",
+      "hint": "将 Magnetite 设为默认浏览器后，此设置适用于来自邮件、Slack 等应用的链接。小窗是独立的轻量窗口，点按即可将网页移入空间。"
+    },
+    "something_else": "其他选项"
+  },
+  "done": {
+    "title": "可以开始了",
+    "intro": "这是你选择的设置，之后均可在设置中更改。",
+    "intro_importing": "开始浏览时将导入你的标签页。下方是你的选择，之后均可在设置中更改。",
+    "tabs": {
+      "label": "标签页",
+      "from": "来自 {browsers}",
+      "browser": "{browser}（{spaces}，{tabs}）",
+      "and": "{rest}和{last}",
+      "fresh": "全新开始，不导入内容"
+    },
+    "search": {
+      "label": "搜索",
+      "own": "自定义"
+    },
+    "ads": {
+      "label": "广告与跟踪器",
+      "off": "不拦截",
+      "on_other": "使用 {count} 个列表拦截"
+    },
+    "tabs_left": {
+      "label": "闲置标签页",
+      "archived": "{unload}后卸载，{archive}后归档",
+      "never_archived": "{unload}后卸载，不自动归档",
+      "a_while": "一段时间"
+    },
+    "look": {
+      "label": "外观",
+      "summary": "{layout}，{text}",
+      "sidebar": "全部放在侧栏",
+      "top_bar": "使用顶栏",
+      "top_bar_right": "使用顶栏，侧栏在右侧",
+      "small": "小号文字",
+      "normal": "标准文字",
+      "large": "大号文字",
+      "largest": "最大号文字",
+      "percent": "文字大小 {percent}%"
+    },
+    "sync": {
+      "label": "同步",
+      "on": "与其他设备同步",
+      "off": "仅保存在本机"
+    },
+    "more_keys": "更多快捷键见“设置 → 快捷键”。",
+    "default_browser": {
+      "label": "将 Magnetite 设为默认浏览器",
+      "hint": "邮件、Slack 等应用的链接将由 Magnetite 打开。开始浏览后，macOS 会立即请求你确认。"
+    },
+    "import_failed_other": "{failures} 未导入任何内容。请重新开始以跳过这些项目。"
+  },
+  "actions": {
+    "skip": "跳过设置向导",
+    "go_through": "继续设置向导",
+    "go_on_without": "跳过并继续",
+    "not_now": "暂不",
+    "start_fresh": "全新开始",
+    "importing": "正在导入…",
+    "start": "开始浏览"
+  }
+}
