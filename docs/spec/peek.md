@@ -13,6 +13,7 @@ it as a tab, or put it beside the current tab in split view.
 | `Shift`+click on a link | Any tab |
 | "Open Link in Peek" in a link's menu | Any tab |
 | "Open Image in Peek" in an image's menu | Any tab |
+| "Search in Peek" in the menu of selected text: the search of the item above it, with the engine of Settings → Search | Any tab |
 | `Shift+Enter` on an address, search, bookmark or visit in the command bar (`command-bar.md`) | Over the page in front |
 | A link from another app | Only if the setting below says so |
 
@@ -25,10 +26,12 @@ it as a tab, or put it beside the current tab in split view.
   they wait, load in the background or come to the front (`sidebar.md`,
   "Tab rows").
 - Settings → Links → "Open links from other apps in" offers "a mini
-  window" (the default, `mini-window.md`), "a new tab in the current space"
-  and "a peek window".
-- A rule can send the links to a site to a space of their own: they open
-  as tabs there, never as a peek (`spaces.md`, "Links from other apps").
+  window" (the default, `mini-window.md`), "a new tab" and "a peek window".
+- A rule can send the links to a site to a space of their own: as peeks
+  they open over that space, which comes to the front, in its profile; a
+  rule for "an isolated tab" gives the peek an isolated profile of its own,
+  and a link to the site of a favorite with a profile of its own runs in
+  that profile (`spaces.md`, "Links from other apps").
 - An address Magnetite does not open from that source, such as
   `javascript:` or `data:`, opens nothing.
 
@@ -50,7 +53,8 @@ it as a tab, or put it beside the current tab in split view.
 - A link inside the peek navigates the peek. A link there that asks for a
   new tab or window opens as a Today tab, like one from the tab itself; the
   peek stays with its tab. The menu of a link in the peek or in a web panel
-  has no "Open Link in Peek", that of an image no "Open Image in Peek".
+  has no "Open Link in Peek", that of an image no "Open Image in Peek", that
+  of selected text no "Search in Peek".
 - While a peek is open, reload, back and forward (the sidebar's buttons and
   the menu bar's commands), zoom, Copy Link, the capture tool, developer
   tools and extension popups act on the peeked page. `Cmd+W` closes the

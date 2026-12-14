@@ -18,7 +18,8 @@
     "open_as_tab_mac": "作为标签页打开（⌘O）",
     "split": "在分屏中打开",
     "open_link": "预览链接",
-    "open_image": "预览图片"
+    "open_image": "预览图片",
+    "search": "在预览窗口中搜索"
   },
   "isolated": {
     "open_link": "在隔离标签页中打开链接"

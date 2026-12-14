@@ -114,7 +114,8 @@ the row turns the icon into a back arrow that takes the page back.
   of memory, such pages are unloaded without waiting, also with "never":
   at the system's warning the half that was off screen the longest, at its
   critical level all of them.
-- While no page is on screen (every tab closed, or a new space), the page
+- While no page is on screen (every tab closed, none left but favorites
+  and pinned tabs whose pages are not loaded, or a new space), the page
   area shows the logo and "Press ⌘T to open a tab", or the picture chosen
   for the space's empty window (`spaces.md`, "Look").
 - **Favorites and pinned tabs stay loaded** once opened, until they are
@@ -365,8 +366,10 @@ Code: `crates/engine/src/tabshare.rs`, `tabshare_hook.js`;
 - A tab that comes to Today from Pinned or the favorites counts as used at
   that moment, so auto-archive does not take it for the time before.
 - Closing the tab in front shows the next one of the space (a favorite:
-  another page on screen, else the space's first tab). With none left, no
-  tab is in front; a closed pinned tab does not load again by itself.
+  another page on screen, else the space's first tab), passing over pinned
+  tabs whose pages are not loaded; after the last row, another page on
+  screen. With none left, no tab is in front; a closed pinned tab does not
+  load again by itself.
 - "Remove from favorites" and "Move to …" put the tab at the top of Today,
   in the current space or the chosen one. A private favorite stays private
   there: a Today tab in its profile, neither saved nor archived. Where the spaces use more than
@@ -383,6 +386,8 @@ Code: `crates/engine/src/tabshare.rs`, `tabshare_hook.js`;
 ## Favorites
 
 - A favorite runs in a profile: its cookies and logins are that profile's.
+  A link from another app to its site runs in that profile too when the
+  profile is the favorite's own (`spaces.md`, "Links from other apps").
   The sidebar shows the favorites of all profiles as one grid in one
   order, which is theirs alone: dragging a tile, or Settings → Favorites,
   sorts a favorite among all of them, and its profile stays. The order of
@@ -536,7 +541,7 @@ over the edge to a window or screen beside this one does not bring the
 sidebar out. Every window has this edge for its own sidebar; on Windows
 and Linux only the window in use reacts, as another Magnetite window may lie
 over that edge. The sidebar that slid out leaves when the pointer does, or on
-Esc; its sidebar button or `Cmd+S` docks it again. On Linux under Wayland a
+Esc, and on Windows when a web panel opens over it; its sidebar button or `Cmd+S` docks it again. On Linux under Wayland a
 press on that edge slides it out at once, and so does a finger, which also
 gives it the keyboard; it then leaves when a page takes the keyboard back: a
 tap on the page, or a tab picked in it. The sidebar is docked at every start.

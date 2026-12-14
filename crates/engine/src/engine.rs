@@ -36,6 +36,9 @@ pub struct ContextProfile {
     pub id: String,
     /// In memory only: logins and storage are gone when Magnetite quits.
     pub ephemeral: bool,
+    /// Websites in it get protection against fingerprinting
+    /// (`fingerprint.rs`).
+    pub protected: bool,
 }
 
 /// Identifies one of Magnetite's main windows (a frame with its sidebar
@@ -297,6 +300,9 @@ pub(crate) struct Inner {
     /// Spaces a mini window offers to open its page in, `(id, title)`
     /// (`set_mini_spaces`).
     pub mini_spaces: Vec<(String, String)>,
+    /// The space a mini window being made names in "Open in" instead of
+    /// the first of `mini_spaces` (`create_mini`), until its row takes it.
+    pub mini_homes: HashMap<crate::ContentId, String>,
     /// The notification panel (`notifications.rs`), once made.
     pub notifications: Option<Window>,
     /// Its height as its page asked.
@@ -452,6 +458,7 @@ impl Engine {
                 overlay_detached: false,
                 quick_from_outside: false,
                 mini_spaces: Vec::new(),
+                mini_homes: HashMap::new(),
                 notifications: None,
                 notifications_height: 0,
                 notifications_win: 1,
@@ -800,7 +807,7 @@ impl Engine {
                 ..Default::default()
             }
         };
-        let mut handler = ContextSetup::new(profile.id.clone());
+        let mut handler = ContextSetup::new(profile.id.clone(), profile.protected);
         let ctx = request_context_create_context(Some(&settings), Some(&mut handler))?;
         self.lock().contexts.insert(profile.id.clone(), ctx.clone());
         Some(ctx)
@@ -1078,11 +1085,15 @@ pub(crate) fn prepare_context(ctx: &RequestContext) -> bool {
 wrap_request_context_handler! {
     struct ContextSetup {
         profile: String,
+        protected: bool,
     }
     impl RequestContextHandler {
         fn on_request_context_initialized(&self, request_context: Option<&mut RequestContext>) {
             if let Some(ctx) = request_context {
                 prepare_context(ctx);
+                // Before the context's first page: Chromium reads it when
+                // it starts a process for one.
+                crate::fingerprint::apply(ctx, self.protected);
             }
             Engine::global().context_ready(&self.profile);
         }

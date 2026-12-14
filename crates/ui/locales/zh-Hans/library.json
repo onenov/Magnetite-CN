@@ -14,7 +14,9 @@
     "remove": "从历史记录中移除",
     "no_match": "没有匹配的网页。",
     "empty": "暂无历史记录。",
-    "private": "无痕个人资料下的网页不会留下浏览记录。"
+    "private": "无痕个人资料下的网页不会留下浏览记录。",
+    "pick_profile": "查看其他个人资料的历史记录",
+    "profile_tip": "{name} 的历史记录"
   },
   "bookmarks": {
     "title": "书签",
