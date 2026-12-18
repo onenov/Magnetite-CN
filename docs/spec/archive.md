@@ -17,10 +17,10 @@ share the archive (below, "On other devices").
 - Auto-archive (below).
 - Deleting a space: its pinned and Today tabs. A pinned one comes back as a
   Today tab.
-- Removing a pinned tab: the × on its row or a middle click (a tab
-  without a loaded page, at its pinned page, and not a smart folder's own
-  item), or "Remove from pinned tabs" in its menu (`sidebar.md`). It is
-  archived at its pinned page and comes back as a Today tab. "Move to
+- Removing a pinned tab: "Remove from pinned tabs" in its menu
+  (`sidebar.md`). It is archived at its pinned page and comes back as a
+  Today tab. (The crossed-out pin on its row unpins it into Today, where
+  its × archives it like any Today tab.) "Move to
   bookmarks" in its menu, or in the menu of its folder, archives it the
   same way (`bookmarks.md`).
 - Removing a favorite in Settings → Favorites (`settings.md`): archived at
@@ -147,7 +147,8 @@ archive, bring tabs back from it, and a tab closed on a phone goes there
   every later write keeps saying so: a record before that is not taken as
   removed for missing there.
 - Not sent, as with the sidebar: tabs of a space kept on this device, also
-  after the space was deleted, and tabs that ran in a profile kept on it.
+  after the space was deleted, a favorite kept on it, also once removed,
+  and tabs that ran in a profile kept on it.
   They stay in this device's archive, and such records from another device
   are not taken. Tabs of private profiles are never archived.
 - Records that arrive are checked like tabs that arrive: an address

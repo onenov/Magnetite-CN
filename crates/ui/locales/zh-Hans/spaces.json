@@ -181,7 +181,10 @@
       "address_label": "收藏“{name}”的网址",
       "address_discard": "放弃更改",
       "address_discard_title": "恢复已保存的网址（Esc）",
-      "address_save_title": "保存新地址（Enter）"
+      "address_save_title": "保存新地址（Enter）",
+      "only_hint": "此收藏仅保留在本机。仍同步此收藏的其他设备会在下次同步时将其移除。如果它有独立的个人资料，则会保留到你在相应设备上手动移除为止。",
+      "only_hint_profile": "不同步。此收藏的个人资料会与仅保留在本机的空间一起留在这台设备上。",
+      "only_hint_private": "不同步。隐私收藏仅保留到退出 Magnetite 时。"
     },
     "columns": {
       "name": "名称",
